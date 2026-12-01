@@ -11,6 +11,15 @@
     <atom:link href="/" rel="self" type="application/rss+xml" />
     
     <item>
+      <title>ZAStencil: Cost-Guided Stencil Mapping on Arm SME2</title>
+      <link>https://zwang4.github.io/publication/ppopp27/</link>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      
+      <guid>https://zwang4.github.io/publication/ppopp27/</guid>
+      <description></description>
+    </item>
+    
+    <item>
       <title>CapOpt: Capability-aware Superoptimization for Secure and Provably Faster Code</title>
       <link>https://zwang4.github.io/publication/oopsla26/</link>
       <pubDate>Sun, 02 Aug 2026 00:00:00 +0100</pubDate>
@@ -115,15 +124,6 @@
       <pubDate>Sat, 03 Jan 2026 00:00:00 +0000</pubDate>
       
       <guid>https://zwang4.github.io/publication/thpc/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>ZAStencil: Cost-Guided Stencil Mapping on Arm SME2</title>
-      <link>https://zwang4.github.io/publication/ppopp27/</link>
-      <pubDate>Thu, 01 Jan 2026 00:00:00 +0000</pubDate>
-      
-      <guid>https://zwang4.github.io/publication/ppopp27/</guid>
       <description></description>
     </item>
     

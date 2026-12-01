@@ -5,6 +5,15 @@
     
     <url>
     
+      <loc>https://zwang4.github.io/publication/ppopp27/</loc>
+      <lastmod>2026-11-30T00:00:00+00:00</lastmod>
+    </url>
+    
+  
+    
+    
+    <url>
+    
       <loc>https://zwang4.github.io/publication/oopsla26/</loc>
       <lastmod>2026-08-02T00:00:00+01:00</lastmod>
     </url>
@@ -106,15 +115,6 @@
     
       <loc>https://zwang4.github.io/publication/thpc/</loc>
       <lastmod>2026-01-03T00:00:00+00:00</lastmod>
-    </url>
-    
-  
-    
-    
-    <url>
-    
-      <loc>https://zwang4.github.io/publication/ppopp27/</loc>
-      <lastmod>2026-01-01T00:00:00+00:00</lastmod>
     </url>
     
   
@@ -1473,7 +1473,17 @@
     <url>
     
       <loc>https://zwang4.github.io/publication_topics/0/</loc>
-      <lastmod>2026-08-02T00:00:00+01:00</lastmod>
+      <lastmod>2026-11-30T00:00:00+00:00</lastmod>
+      <priority>0</priority>
+    </url>
+    
+  
+    
+    
+    <url>
+    
+      <loc>https://zwang4.github.io/publication_types/1/</loc>
+      <lastmod>2026-11-30T00:00:00+00:00</lastmod>
       <priority>0</priority>
     </url>
     
@@ -1492,8 +1502,8 @@
     
     <url>
     
-      <loc>https://zwang4.github.io/publication_types/1/</loc>
-      <lastmod>2026-08-02T00:00:00+01:00</lastmod>
+      <loc>https://zwang4.github.io/publication_types/2/</loc>
+      <lastmod>2026-08-01T00:00:00+01:00</lastmod>
       <priority>0</priority>
     </url>
     
@@ -1504,16 +1514,6 @@
     
       <loc>https://zwang4.github.io/publication_topics/2/</loc>
       <lastmod>2026-01-12T00:00:00+00:00</lastmod>
-      <priority>0</priority>
-    </url>
-    
-  
-    
-    
-    <url>
-    
-      <loc>https://zwang4.github.io/publication_types/2/</loc>
-      <lastmod>2026-08-01T00:00:00+01:00</lastmod>
       <priority>0</priority>
     </url>
     
@@ -1672,7 +1672,7 @@
     <url>
     
       <loc>https://zwang4.github.io/publication_topics/</loc>
-      <lastmod>2026-08-02T00:00:00+01:00</lastmod>
+      <lastmod>2026-11-30T00:00:00+00:00</lastmod>
       <priority>0</priority>
     </url>
     
@@ -1682,7 +1682,7 @@
     <url>
     
       <loc>https://zwang4.github.io/publication_types/</loc>
-      <lastmod>2026-08-02T00:00:00+01:00</lastmod>
+      <lastmod>2026-11-30T00:00:00+00:00</lastmod>
       <priority>0</priority>
     </url>
     
