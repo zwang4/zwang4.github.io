@@ -7,10 +7,19 @@
     <generator>Hugo -- gohugo.io</generator>
     <language>en-gb</language>
     <copyright>&amp;copy; 2019</copyright>
-    <lastBuildDate>Mon, 12 Jan 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 00:00:00 +0000</lastBuildDate>
     
 	<atom:link href="https://zwang4.github.io/publication_topics/2/index.xml" rel="self" type="application/rss+xml" />
     
+    
+    <item>
+      <title>AutoReRep: Routing Mathematical Methods for Neural Representation Diagnosis</title>
+      <link>https://zwang4.github.io/publication/aaai27/</link>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      
+      <guid>https://zwang4.github.io/publication/aaai27/</guid>
+      <description></description>
+    </item>
     
     <item>
       <title>SuperEar: Eavesdropping on Mobile Voice Calls via Stealthy Acoustic Metamaterial</title>
