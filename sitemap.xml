@@ -1491,16 +1491,6 @@
     
     <url>
     
-      <loc>https://zwang4.github.io/publication_types/1/</loc>
-      <lastmod>2026-12-03T00:00:00+00:00</lastmod>
-      <priority>0</priority>
-    </url>
-    
-  
-    
-    
-    <url>
-    
       <loc>https://zwang4.github.io/publication_topics/1/</loc>
       <lastmod>2026-05-03T00:00:00+01:00</lastmod>
       <priority>0</priority>
@@ -1511,8 +1501,8 @@
     
     <url>
     
-      <loc>https://zwang4.github.io/publication_types/2/</loc>
-      <lastmod>2026-08-01T00:00:00+01:00</lastmod>
+      <loc>https://zwang4.github.io/publication_types/1/</loc>
+      <lastmod>2026-12-03T00:00:00+00:00</lastmod>
       <priority>0</priority>
     </url>
     
@@ -1523,6 +1513,16 @@
     
       <loc>https://zwang4.github.io/publication_topics/2/</loc>
       <lastmod>2026-12-03T00:00:00+00:00</lastmod>
+      <priority>0</priority>
+    </url>
+    
+  
+    
+    
+    <url>
+    
+      <loc>https://zwang4.github.io/publication_types/2/</loc>
+      <lastmod>2026-08-01T00:00:00+01:00</lastmod>
       <priority>0</priority>
     </url>
     
