@@ -1,5 +1,22 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  
+    
+    
+    <url>
+    
+      <loc>https://zwang4.github.io/publication_types/1/</loc>
+      <lastmod>2026-12-03T00:00:00+00:00</lastmod>
+    </url>
+    
+  
+    
+    
+    <url>
+    
+      <loc>https://zwang4.github.io/publication_topics/2/</loc>
+      <lastmod>2026-12-03T00:00:00+00:00</lastmod>
+    </url>
+    
   
     
     
@@ -7,6 +24,42 @@
     
       <loc>https://zwang4.github.io/publication/aaai27/</loc>
       <lastmod>2026-12-03T00:00:00+00:00</lastmod>
+    </url>
+    
+  
+    
+    
+    <url>
+    
+      <loc>https://zwang4.github.io/publication_topics/</loc>
+      <lastmod>2026-12-03T00:00:00+00:00</lastmod>
+    </url>
+    
+  
+    
+    
+    <url>
+    
+      <loc>https://zwang4.github.io/publication_types/</loc>
+      <lastmod>2026-12-03T00:00:00+00:00</lastmod>
+    </url>
+    
+  
+    
+    
+    <url>
+    
+      <loc>https://zwang4.github.io/</loc>
+      <lastmod>2026-12-03T00:00:00+00:00</lastmod>
+    </url>
+    
+  
+    
+    
+    <url>
+    
+      <loc>https://zwang4.github.io/publication_topics/0/</loc>
+      <lastmod>2026-11-30T00:00:00+00:00</lastmod>
     </url>
     
   
@@ -24,7 +77,16 @@
     <url>
     
       <loc>https://zwang4.github.io/publication/oopsla26/</loc>
-      <lastmod>2026-08-02T00:00:00+01:00</lastmod>
+      <lastmod>2026-08-02T00:00:00+00:00</lastmod>
+    </url>
+    
+  
+    
+    
+    <url>
+    
+      <loc>https://zwang4.github.io/publication_types/2/</loc>
+      <lastmod>2026-08-01T00:00:00+00:00</lastmod>
     </url>
     
   
@@ -33,7 +95,7 @@
     <url>
     
       <loc>https://zwang4.github.io/publication/tpds26/</loc>
-      <lastmod>2026-08-01T00:00:00+01:00</lastmod>
+      <lastmod>2026-08-01T00:00:00+00:00</lastmod>
     </url>
     
   
@@ -42,7 +104,7 @@
     <url>
     
       <loc>https://zwang4.github.io/publication/sc26/</loc>
-      <lastmod>2026-07-02T00:00:00+01:00</lastmod>
+      <lastmod>2026-07-02T00:00:00+00:00</lastmod>
     </url>
     
   
@@ -51,7 +113,16 @@
     <url>
     
       <loc>https://zwang4.github.io/publication/sc26-1/</loc>
-      <lastmod>2026-07-01T00:00:00+01:00</lastmod>
+      <lastmod>2026-07-01T00:00:00+00:00</lastmod>
+    </url>
+    
+  
+    
+    
+    <url>
+    
+      <loc>https://zwang4.github.io/publication_topics/1/</loc>
+      <lastmod>2026-05-03T00:00:00+00:00</lastmod>
     </url>
     
   
@@ -60,7 +131,7 @@
     <url>
     
       <loc>https://zwang4.github.io/publication/ismm26/</loc>
-      <lastmod>2026-05-03T00:00:00+01:00</lastmod>
+      <lastmod>2026-05-03T00:00:00+00:00</lastmod>
     </url>
     
   
@@ -78,7 +149,7 @@
     <url>
     
       <loc>https://zwang4.github.io/publication/aihpc2/</loc>
-      <lastmod>2026-04-12T00:00:00+01:00</lastmod>
+      <lastmod>2026-04-12T00:00:00+00:00</lastmod>
     </url>
     
   
@@ -87,7 +158,7 @@
     <url>
     
       <loc>https://zwang4.github.io/publication/aihpc/</loc>
-      <lastmod>2026-04-12T00:00:00+01:00</lastmod>
+      <lastmod>2026-04-12T00:00:00+00:00</lastmod>
     </url>
     
   
@@ -131,6 +202,42 @@
     
     <url>
     
+      <loc>https://zwang4.github.io/tags/compiler/</loc>
+      <lastmod>2025-10-27T00:00:00+00:00</lastmod>
+    </url>
+    
+  
+    
+    
+    <url>
+    
+      <loc>https://zwang4.github.io/tags/energy-optimisation/</loc>
+      <lastmod>2025-10-27T00:00:00+00:00</lastmod>
+    </url>
+    
+  
+    
+    
+    <url>
+    
+      <loc>https://zwang4.github.io/tags/mobile-computing/</loc>
+      <lastmod>2025-10-27T00:00:00+00:00</lastmod>
+    </url>
+    
+  
+    
+    
+    <url>
+    
+      <loc>https://zwang4.github.io/project/</loc>
+      <lastmod>2025-10-27T00:00:00+00:00</lastmod>
+    </url>
+    
+  
+    
+    
+    <url>
+    
       <loc>https://zwang4.github.io/project/rs/</loc>
       <lastmod>2025-10-27T00:00:00+00:00</lastmod>
     </url>
@@ -140,8 +247,26 @@
     
     <url>
     
+      <loc>https://zwang4.github.io/tags/runtime/</loc>
+      <lastmod>2025-10-27T00:00:00+00:00</lastmod>
+    </url>
+    
+  
+    
+    
+    <url>
+    
+      <loc>https://zwang4.github.io/tags/</loc>
+      <lastmod>2025-10-27T00:00:00+00:00</lastmod>
+    </url>
+    
+  
+    
+    
+    <url>
+    
       <loc>https://zwang4.github.io/publication/ubicomp26/</loc>
-      <lastmod>2025-09-18T12:00:00+01:00</lastmod>
+      <lastmod>2025-09-18T12:00:00+00:00</lastmod>
     </url>
     
   
@@ -150,7 +275,7 @@
     <url>
     
       <loc>https://zwang4.github.io/publication/nips25/</loc>
-      <lastmod>2025-09-18T09:00:00+01:00</lastmod>
+      <lastmod>2025-09-18T09:00:00+00:00</lastmod>
     </url>
     
   
@@ -159,7 +284,7 @@
     <url>
     
       <loc>https://zwang4.github.io/publication/ase25/</loc>
-      <lastmod>2025-09-11T12:00:00+01:00</lastmod>
+      <lastmod>2025-09-11T12:00:00+00:00</lastmod>
     </url>
     
   
@@ -168,7 +293,7 @@
     <url>
     
       <loc>https://zwang4.github.io/publication/iiswc25/</loc>
-      <lastmod>2025-08-20T12:00:00+01:00</lastmod>
+      <lastmod>2025-08-20T12:00:00+00:00</lastmod>
     </url>
     
   
@@ -177,7 +302,7 @@
     <url>
     
       <loc>https://zwang4.github.io/publication/tifs25/</loc>
-      <lastmod>2025-06-22T12:00:00+01:00</lastmod>
+      <lastmod>2025-06-22T12:00:00+00:00</lastmod>
     </url>
     
   
@@ -186,7 +311,7 @@
     <url>
     
       <loc>https://zwang4.github.io/publication/mobicom25/</loc>
-      <lastmod>2025-06-20T12:00:00+01:00</lastmod>
+      <lastmod>2025-06-20T12:00:00+00:00</lastmod>
     </url>
     
   
@@ -195,7 +320,7 @@
     <url>
     
       <loc>https://zwang4.github.io/publication/ismm25/</loc>
-      <lastmod>2025-05-03T00:00:00+01:00</lastmod>
+      <lastmod>2025-05-03T00:00:00+00:00</lastmod>
     </url>
     
   
@@ -204,7 +329,7 @@
     <url>
     
       <loc>https://zwang4.github.io/publication/icml25/</loc>
-      <lastmod>2025-04-30T12:00:00+01:00</lastmod>
+      <lastmod>2025-04-30T12:00:00+00:00</lastmod>
     </url>
     
   
@@ -213,7 +338,7 @@
     <url>
     
       <loc>https://zwang4.github.io/publication/ijcai25/</loc>
-      <lastmod>2025-04-29T00:00:00+01:00</lastmod>
+      <lastmod>2025-04-29T00:00:00+00:00</lastmod>
     </url>
     
   
@@ -276,7 +401,7 @@
     <url>
     
       <loc>https://zwang4.github.io/publication/emnlp24-2/</loc>
-      <lastmod>2024-10-21T00:00:00+01:00</lastmod>
+      <lastmod>2024-10-21T00:00:00+00:00</lastmod>
     </url>
     
   
@@ -285,7 +410,7 @@
     <url>
     
       <loc>https://zwang4.github.io/publication/acl24/</loc>
-      <lastmod>2024-10-20T00:00:00+01:00</lastmod>
+      <lastmod>2024-10-20T00:00:00+00:00</lastmod>
     </url>
     
   
@@ -347,8 +472,17 @@
     
     <url>
     
+      <loc>https://zwang4.github.io/tags/machine-learning/</loc>
+      <lastmod>2023-10-20T00:00:00+00:00</lastmod>
+    </url>
+    
+  
+    
+    
+    <url>
+    
       <loc>https://zwang4.github.io/project/ktp/</loc>
-      <lastmod>2023-10-20T00:00:00+01:00</lastmod>
+      <lastmod>2023-10-20T00:00:00+00:00</lastmod>
     </url>
     
   
@@ -357,7 +491,7 @@
     <url>
     
       <loc>https://zwang4.github.io/publication/tits/</loc>
-      <lastmod>2023-10-09T11:00:00+01:00</lastmod>
+      <lastmod>2023-10-09T11:00:00+00:00</lastmod>
     </url>
     
   
@@ -375,7 +509,7 @@
     <url>
     
       <loc>https://zwang4.github.io/publication/tmc23/</loc>
-      <lastmod>2023-09-13T00:00:00+01:00</lastmod>
+      <lastmod>2023-09-13T00:00:00+00:00</lastmod>
     </url>
     
   
@@ -384,7 +518,7 @@
     <url>
     
       <loc>https://zwang4.github.io/publication/tsusc/</loc>
-      <lastmod>2023-09-11T11:00:00+01:00</lastmod>
+      <lastmod>2023-09-11T11:00:00+00:00</lastmod>
     </url>
     
   
@@ -393,7 +527,7 @@
     <url>
     
       <loc>https://zwang4.github.io/publication/fse23/</loc>
-      <lastmod>2023-06-24T00:00:00+01:00</lastmod>
+      <lastmod>2023-06-24T00:00:00+00:00</lastmod>
     </url>
     
   
@@ -402,7 +536,7 @@
     <url>
     
       <loc>https://zwang4.github.io/publication/sc23-2/</loc>
-      <lastmod>2023-06-17T00:00:00+01:00</lastmod>
+      <lastmod>2023-06-17T00:00:00+00:00</lastmod>
     </url>
     
   
@@ -411,7 +545,7 @@
     <url>
     
       <loc>https://zwang4.github.io/publication/sc23-1/</loc>
-      <lastmod>2023-06-17T00:00:00+01:00</lastmod>
+      <lastmod>2023-06-17T00:00:00+00:00</lastmod>
     </url>
     
   
@@ -420,7 +554,7 @@
     <url>
     
       <loc>https://zwang4.github.io/publication/icpp23/</loc>
-      <lastmod>2023-06-16T00:00:00+01:00</lastmod>
+      <lastmod>2023-06-16T00:00:00+00:00</lastmod>
     </url>
     
   
@@ -429,7 +563,7 @@
     <url>
     
       <loc>https://zwang4.github.io/project/m4secure/</loc>
-      <lastmod>2023-05-20T00:00:00+01:00</lastmod>
+      <lastmod>2023-05-20T00:00:00+00:00</lastmod>
     </url>
     
   
@@ -438,7 +572,7 @@
     <url>
     
       <loc>https://zwang4.github.io/publication/plarch23/</loc>
-      <lastmod>2023-05-14T00:00:00+01:00</lastmod>
+      <lastmod>2023-05-14T00:00:00+00:00</lastmod>
     </url>
     
   
@@ -447,7 +581,7 @@
     <url>
     
       <loc>https://zwang4.github.io/publication/ics23/</loc>
-      <lastmod>2023-04-14T00:00:00+01:00</lastmod>
+      <lastmod>2023-04-14T00:00:00+00:00</lastmod>
     </url>
     
   
@@ -474,7 +608,7 @@
     <url>
     
       <loc>https://zwang4.github.io/publication/tpds22/</loc>
-      <lastmod>2022-10-20T00:00:00+01:00</lastmod>
+      <lastmod>2022-10-20T00:00:00+00:00</lastmod>
     </url>
     
   
@@ -483,7 +617,16 @@
     <url>
     
       <loc>https://zwang4.github.io/publication/icdm/</loc>
-      <lastmod>2022-10-13T00:00:00+01:00</lastmod>
+      <lastmod>2022-10-13T00:00:00+00:00</lastmod>
+    </url>
+    
+  
+    
+    
+    <url>
+    
+      <loc>https://zwang4.github.io/tags/artificial-intelligence/</loc>
+      <lastmod>2022-08-10T00:00:00+00:00</lastmod>
     </url>
     
   
@@ -492,7 +635,16 @@
     <url>
     
       <loc>https://zwang4.github.io/project/deepcompiler/</loc>
-      <lastmod>2022-08-10T00:00:00+01:00</lastmod>
+      <lastmod>2022-08-10T00:00:00+00:00</lastmod>
+    </url>
+    
+  
+    
+    
+    <url>
+    
+      <loc>https://zwang4.github.io/publication_topics/3/</loc>
+      <lastmod>2022-08-03T00:00:00+00:00</lastmod>
     </url>
     
   
@@ -501,7 +653,7 @@
     <url>
     
       <loc>https://zwang4.github.io/publication/ton/</loc>
-      <lastmod>2022-08-03T00:00:00+01:00</lastmod>
+      <lastmod>2022-08-03T00:00:00+00:00</lastmod>
     </url>
     
   
@@ -510,7 +662,7 @@
     <url>
     
       <loc>https://zwang4.github.io/publication/ubicomp23/</loc>
-      <lastmod>2022-07-11T00:00:00+01:00</lastmod>
+      <lastmod>2022-07-11T00:00:00+00:00</lastmod>
     </url>
     
   
@@ -519,7 +671,7 @@
     <url>
     
       <loc>https://zwang4.github.io/publication/sc22-2/</loc>
-      <lastmod>2022-06-14T00:00:00+01:00</lastmod>
+      <lastmod>2022-06-14T00:00:00+00:00</lastmod>
     </url>
     
   
@@ -528,7 +680,7 @@
     <url>
     
       <loc>https://zwang4.github.io/publication/sc22-1/</loc>
-      <lastmod>2022-06-13T00:00:00+01:00</lastmod>
+      <lastmod>2022-06-13T00:00:00+00:00</lastmod>
     </url>
     
   
@@ -537,7 +689,7 @@
     <url>
     
       <loc>https://zwang4.github.io/publication/icdcs22/</loc>
-      <lastmod>2022-04-04T00:00:00+01:00</lastmod>
+      <lastmod>2022-04-04T00:00:00+00:00</lastmod>
     </url>
     
   
@@ -618,7 +770,7 @@
     <url>
     
       <loc>https://zwang4.github.io/project/hs/</loc>
-      <lastmod>2021-10-26T00:00:00+01:00</lastmod>
+      <lastmod>2021-10-26T00:00:00+00:00</lastmod>
     </url>
     
   
@@ -627,7 +779,7 @@
     <url>
     
       <loc>https://zwang4.github.io/publication/ubicomp22/</loc>
-      <lastmod>2021-10-11T00:00:00+01:00</lastmod>
+      <lastmod>2021-10-11T00:00:00+00:00</lastmod>
     </url>
     
   
@@ -636,7 +788,7 @@
     <url>
     
       <loc>https://zwang4.github.io/project/fb/</loc>
-      <lastmod>2021-10-06T00:00:00+01:00</lastmod>
+      <lastmod>2021-10-06T00:00:00+00:00</lastmod>
     </url>
     
   
@@ -645,7 +797,7 @@
     <url>
     
       <loc>https://zwang4.github.io/publication/tkde/</loc>
-      <lastmod>2021-09-11T00:00:00+01:00</lastmod>
+      <lastmod>2021-09-11T00:00:00+00:00</lastmod>
     </url>
     
   
@@ -654,7 +806,7 @@
     <url>
     
       <loc>https://zwang4.github.io/publication/lcpc21/</loc>
-      <lastmod>2021-09-01T00:00:00+01:00</lastmod>
+      <lastmod>2021-09-01T00:00:00+00:00</lastmod>
     </url>
     
   
@@ -663,7 +815,7 @@
     <url>
     
       <loc>https://zwang4.github.io/publication/mobicom21/</loc>
-      <lastmod>2021-08-06T00:00:00+01:00</lastmod>
+      <lastmod>2021-08-06T00:00:00+00:00</lastmod>
     </url>
     
   
@@ -672,7 +824,7 @@
     <url>
     
       <loc>https://zwang4.github.io/publication/sc21/</loc>
-      <lastmod>2021-06-22T00:00:00+01:00</lastmod>
+      <lastmod>2021-06-22T00:00:00+00:00</lastmod>
     </url>
     
   
@@ -681,7 +833,7 @@
     <url>
     
       <loc>https://zwang4.github.io/publication/tpds21-2/</loc>
-      <lastmod>2021-06-03T00:00:00+01:00</lastmod>
+      <lastmod>2021-06-03T00:00:00+00:00</lastmod>
     </url>
     
   
@@ -690,7 +842,7 @@
     <url>
     
       <loc>https://zwang4.github.io/publication/tpds21-1/</loc>
-      <lastmod>2021-05-24T00:00:00+01:00</lastmod>
+      <lastmod>2021-05-24T00:00:00+00:00</lastmod>
     </url>
     
   
@@ -699,7 +851,7 @@
     <url>
     
       <loc>https://zwang4.github.io/publication/lctes21/</loc>
-      <lastmod>2021-04-09T00:00:00+01:00</lastmod>
+      <lastmod>2021-04-09T00:00:00+00:00</lastmod>
     </url>
     
   
@@ -762,7 +914,7 @@
     <url>
     
       <loc>https://zwang4.github.io/publication/ijsc/</loc>
-      <lastmod>2020-10-10T11:00:00+01:00</lastmod>
+      <lastmod>2020-10-10T11:00:00+00:00</lastmod>
     </url>
     
   
@@ -771,7 +923,7 @@
     <url>
     
       <loc>https://zwang4.github.io/publication/csj20-2y/</loc>
-      <lastmod>2020-09-29T00:00:00+01:00</lastmod>
+      <lastmod>2020-09-29T00:00:00+00:00</lastmod>
     </url>
     
   
@@ -789,7 +941,16 @@
     <url>
     
       <loc>https://zwang4.github.io/publication/pact20/</loc>
-      <lastmod>2020-07-06T11:00:00+01:00</lastmod>
+      <lastmod>2020-07-06T11:00:00+00:00</lastmod>
+    </url>
+    
+  
+    
+    
+    <url>
+    
+      <loc>https://zwang4.github.io/tags/bug-detection/</loc>
+      <lastmod>2020-04-06T00:00:00+00:00</lastmod>
     </url>
     
   
@@ -798,7 +959,7 @@
     <url>
     
       <loc>https://zwang4.github.io/project/pattern/</loc>
-      <lastmod>2020-04-06T00:00:00+01:00</lastmod>
+      <lastmod>2020-04-06T00:00:00+00:00</lastmod>
     </url>
     
   
@@ -807,7 +968,7 @@
     <url>
     
       <loc>https://zwang4.github.io/publication/acl20/</loc>
-      <lastmod>2020-04-01T00:00:00+01:00</lastmod>
+      <lastmod>2020-04-01T00:00:00+00:00</lastmod>
     </url>
     
   
@@ -816,7 +977,7 @@
     <url>
     
       <loc>https://zwang4.github.io/publication/csj20/</loc>
-      <lastmod>2020-03-30T00:00:00+01:00</lastmod>
+      <lastmod>2020-03-30T00:00:00+00:00</lastmod>
     </url>
     
   
@@ -906,7 +1067,7 @@
     <url>
     
       <loc>https://zwang4.github.io/publication/sensys19/</loc>
-      <lastmod>2019-07-13T00:00:00+01:00</lastmod>
+      <lastmod>2019-07-13T00:00:00+00:00</lastmod>
     </url>
     
   
@@ -941,8 +1102,26 @@
     
     <url>
     
+      <loc>https://zwang4.github.io/tags/energy-accouting/</loc>
+      <lastmod>2018-10-25T00:00:00+00:00</lastmod>
+    </url>
+    
+  
+    
+    
+    <url>
+    
       <loc>https://zwang4.github.io/project/welcometrust/</loc>
-      <lastmod>2018-10-25T00:00:00+01:00</lastmod>
+      <lastmod>2018-10-25T00:00:00+00:00</lastmod>
+    </url>
+    
+  
+    
+    
+    <url>
+    
+      <loc>https://zwang4.github.io/tags/parallel-computing/</loc>
+      <lastmod>2018-10-25T00:00:00+00:00</lastmod>
     </url>
     
   
@@ -960,7 +1139,7 @@
     <url>
     
       <loc>https://zwang4.github.io/publication/conext18/</loc>
-      <lastmod>2018-08-10T00:00:00+01:00</lastmod>
+      <lastmod>2018-08-10T00:00:00+00:00</lastmod>
     </url>
     
   
@@ -969,7 +1148,7 @@
     <url>
     
       <loc>https://zwang4.github.io/publication/ubicomp18/</loc>
-      <lastmod>2018-07-11T00:00:00+01:00</lastmod>
+      <lastmod>2018-07-11T00:00:00+00:00</lastmod>
     </url>
     
   
@@ -987,7 +1166,7 @@
     <url>
     
       <loc>https://zwang4.github.io/publication/mobicom18/</loc>
-      <lastmod>2018-07-01T00:00:00+01:00</lastmod>
+      <lastmod>2018-07-01T00:00:00+00:00</lastmod>
     </url>
     
   
@@ -996,7 +1175,7 @@
     <url>
     
       <loc>https://zwang4.github.io/publication/tops18/</loc>
-      <lastmod>2018-06-28T00:00:00+01:00</lastmod>
+      <lastmod>2018-06-28T00:00:00+00:00</lastmod>
     </url>
     
   
@@ -1014,7 +1193,7 @@
     <url>
     
       <loc>https://zwang4.github.io/publication/ijcai18/</loc>
-      <lastmod>2018-05-01T00:00:00+01:00</lastmod>
+      <lastmod>2018-05-01T00:00:00+00:00</lastmod>
     </url>
     
   
@@ -1076,7 +1255,7 @@
     
     <url>
     
-      <loc>https://zwang4.github.io/publication/cf18/</loc>
+      <loc>https://zwang4.github.io/publication/pieee18/</loc>
       <lastmod>2018-01-01T00:00:00+00:00</lastmod>
     </url>
     
@@ -1085,7 +1264,7 @@
     
     <url>
     
-      <loc>https://zwang4.github.io/publication/pieee18/</loc>
+      <loc>https://zwang4.github.io/publication/cf18/</loc>
       <lastmod>2018-01-01T00:00:00+00:00</lastmod>
     </url>
     
@@ -1113,7 +1292,7 @@
     <url>
     
       <loc>https://zwang4.github.io/publication/ndss17/</loc>
-      <lastmod>2017-09-28T00:00:00+01:00</lastmod>
+      <lastmod>2017-09-28T00:00:00+00:00</lastmod>
     </url>
     
   
@@ -1122,7 +1301,7 @@
     <url>
     
       <loc>https://zwang4.github.io/publication/pact17/</loc>
-      <lastmod>2017-07-01T11:00:00+01:00</lastmod>
+      <lastmod>2017-07-01T11:00:00+00:00</lastmod>
     </url>
     
   
@@ -1131,7 +1310,7 @@
     <url>
     
       <loc>https://zwang4.github.io/publication/cgo17-1/</loc>
-      <lastmod>2017-06-02T12:00:00+01:00</lastmod>
+      <lastmod>2017-06-02T12:00:00+00:00</lastmod>
     </url>
     
   
@@ -1140,7 +1319,7 @@
     <url>
     
       <loc>https://zwang4.github.io/publication/cgo17-2/</loc>
-      <lastmod>2017-06-02T10:00:00+01:00</lastmod>
+      <lastmod>2017-06-02T10:00:00+00:00</lastmod>
     </url>
     
   
@@ -1149,7 +1328,7 @@
     <url>
     
       <loc>https://zwang4.github.io/publication/icdcs17/</loc>
-      <lastmod>2017-04-28T00:00:00+01:00</lastmod>
+      <lastmod>2017-04-28T00:00:00+00:00</lastmod>
     </url>
     
   
@@ -1158,7 +1337,7 @@
     <url>
     
       <loc>https://zwang4.github.io/project/bigcode/</loc>
-      <lastmod>2017-04-27T00:00:00+01:00</lastmod>
+      <lastmod>2017-04-27T00:00:00+00:00</lastmod>
     </url>
     
   
@@ -1167,7 +1346,7 @@
     <url>
     
       <loc>https://zwang4.github.io/publication/infocom17/</loc>
-      <lastmod>2017-04-02T00:00:00+01:00</lastmod>
+      <lastmod>2017-04-02T00:00:00+00:00</lastmod>
     </url>
     
   
@@ -1184,8 +1363,8 @@
     
     <url>
     
-      <loc>https://zwang4.github.io/publication/taco17/</loc>
-      <lastmod>2017-03-28T00:00:00+01:00</lastmod>
+      <loc>https://zwang4.github.io/publication/lctes17/</loc>
+      <lastmod>2017-03-28T00:00:00+00:00</lastmod>
     </url>
     
   
@@ -1193,8 +1372,8 @@
     
     <url>
     
-      <loc>https://zwang4.github.io/publication/lctes17/</loc>
-      <lastmod>2017-03-28T00:00:00+01:00</lastmod>
+      <loc>https://zwang4.github.io/publication/taco17/</loc>
+      <lastmod>2017-03-28T00:00:00+00:00</lastmod>
     </url>
     
   
@@ -1239,7 +1418,7 @@
     <url>
     
       <loc>https://zwang4.github.io/publication/truscom16/</loc>
-      <lastmod>2016-09-01T00:00:00+01:00</lastmod>
+      <lastmod>2016-09-01T00:00:00+00:00</lastmod>
     </url>
     
   
@@ -1248,7 +1427,7 @@
     <url>
     
       <loc>https://zwang4.github.io/project/icase/</loc>
-      <lastmod>2016-04-27T00:00:00+01:00</lastmod>
+      <lastmod>2016-04-27T00:00:00+00:00</lastmod>
     </url>
     
   
@@ -1266,7 +1445,16 @@
     <url>
     
       <loc>https://zwang4.github.io/project/sanders/</loc>
-      <lastmod>2015-07-01T00:00:00+01:00</lastmod>
+      <lastmod>2015-07-01T00:00:00+00:00</lastmod>
+    </url>
+    
+  
+    
+    
+    <url>
+    
+      <loc>https://zwang4.github.io/tags/data-center/</loc>
+      <lastmod>2015-04-27T00:00:00+00:00</lastmod>
     </url>
     
   
@@ -1275,7 +1463,7 @@
     <url>
     
       <loc>https://zwang4.github.io/project/dividend/</loc>
-      <lastmod>2015-04-27T00:00:00+01:00</lastmod>
+      <lastmod>2015-04-27T00:00:00+00:00</lastmod>
     </url>
     
   
@@ -1311,7 +1499,7 @@
     <url>
     
       <loc>https://zwang4.github.io/project/alea/</loc>
-      <lastmod>2014-04-27T00:00:00+01:00</lastmod>
+      <lastmod>2014-04-27T00:00:00+00:00</lastmod>
     </url>
     
   
@@ -1320,7 +1508,7 @@
     <url>
     
       <loc>https://zwang4.github.io/project/fstsmall/</loc>
-      <lastmod>2014-04-27T00:00:00+01:00</lastmod>
+      <lastmod>2014-04-27T00:00:00+00:00</lastmod>
     </url>
     
   
@@ -1400,6 +1588,15 @@
     
     <url>
     
+      <loc>https://zwang4.github.io/publication_types/9/</loc>
+      <lastmod>2011-07-01T00:00:00+00:00</lastmod>
+    </url>
+    
+  
+    
+    
+    <url>
+    
       <loc>https://zwang4.github.io/publication/thesis/</loc>
       <lastmod>2011-07-01T00:00:00+00:00</lastmod>
     </url>
@@ -1445,6 +1642,15 @@
     
     <url>
     
+      <loc>https://zwang4.github.io/publication_types/8/</loc>
+      <lastmod>2009-01-01T00:00:00+00:00</lastmod>
+    </url>
+    
+  
+    
+    
+    <url>
+    
       <loc>https://zwang4.github.io/publication/patent1/</loc>
       <lastmod>2009-01-01T00:00:00+00:00</lastmod>
     </url>
@@ -1481,248 +1687,7 @@
     
     <url>
     
-      <loc>https://zwang4.github.io/publication_topics/0/</loc>
-      <lastmod>2026-11-30T00:00:00+00:00</lastmod>
-      <priority>0</priority>
-    </url>
-    
-  
-    
-    
-    <url>
-    
-      <loc>https://zwang4.github.io/publication_topics/1/</loc>
-      <lastmod>2026-05-03T00:00:00+01:00</lastmod>
-      <priority>0</priority>
-    </url>
-    
-  
-    
-    
-    <url>
-    
-      <loc>https://zwang4.github.io/publication_types/1/</loc>
-      <lastmod>2026-12-03T00:00:00+00:00</lastmod>
-      <priority>0</priority>
-    </url>
-    
-  
-    
-    
-    <url>
-    
-      <loc>https://zwang4.github.io/publication_topics/2/</loc>
-      <lastmod>2026-12-03T00:00:00+00:00</lastmod>
-      <priority>0</priority>
-    </url>
-    
-  
-    
-    
-    <url>
-    
-      <loc>https://zwang4.github.io/publication_types/2/</loc>
-      <lastmod>2026-08-01T00:00:00+01:00</lastmod>
-      <priority>0</priority>
-    </url>
-    
-  
-    
-    
-    <url>
-    
-      <loc>https://zwang4.github.io/publication_topics/3/</loc>
-      <lastmod>2022-08-03T00:00:00+01:00</lastmod>
-      <priority>0</priority>
-    </url>
-    
-  
-    
-    
-    <url>
-    
-      <loc>https://zwang4.github.io/publication_types/8/</loc>
-      <lastmod>2009-01-01T00:00:00+00:00</lastmod>
-      <priority>0</priority>
-    </url>
-    
-  
-    
-    
-    <url>
-    
-      <loc>https://zwang4.github.io/publication_types/9/</loc>
-      <lastmod>2011-07-01T00:00:00+00:00</lastmod>
-      <priority>0</priority>
-    </url>
-    
-  
-    
-    
-    <url>
-    
-      <loc>https://zwang4.github.io/tags/artificial-intelligence/</loc>
-      <lastmod>2022-08-10T00:00:00+01:00</lastmod>
-      <priority>0</priority>
-    </url>
-    
-  
-    
-    
-    <url>
-    
-      <loc>https://zwang4.github.io/tags/bug-detection/</loc>
-      <lastmod>2020-04-06T00:00:00+01:00</lastmod>
-      <priority>0</priority>
-    </url>
-    
-  
-    
-    
-    <url>
-    
       <loc>https://zwang4.github.io/categories/</loc>
-      <priority>0</priority>
-    </url>
-    
-  
-    
-    
-    <url>
-    
-      <loc>https://zwang4.github.io/tags/compiler/</loc>
-      <lastmod>2025-10-27T00:00:00+00:00</lastmod>
-      <priority>0</priority>
-    </url>
-    
-  
-    
-    
-    <url>
-    
-      <loc>https://zwang4.github.io/tags/data-center/</loc>
-      <lastmod>2015-04-27T00:00:00+01:00</lastmod>
-      <priority>0</priority>
-    </url>
-    
-  
-    
-    
-    <url>
-    
-      <loc>https://zwang4.github.io/tags/energy-accouting/</loc>
-      <lastmod>2018-10-25T00:00:00+01:00</lastmod>
-      <priority>0</priority>
-    </url>
-    
-  
-    
-    
-    <url>
-    
-      <loc>https://zwang4.github.io/tags/energy-optimisation/</loc>
-      <lastmod>2025-10-27T00:00:00+00:00</lastmod>
-      <priority>0</priority>
-    </url>
-    
-  
-    
-    
-    <url>
-    
-      <loc>https://zwang4.github.io/tags/machine-learning/</loc>
-      <lastmod>2019-12-25T00:00:00+00:00</lastmod>
-      <priority>0</priority>
-    </url>
-    
-  
-    
-    
-    <url>
-    
-      <loc>https://zwang4.github.io/tags/machine-learning/</loc>
-      <lastmod>2019-12-25T00:00:00+00:00</lastmod>
-      <priority>0</priority>
-    </url>
-    
-  
-    
-    
-    <url>
-    
-      <loc>https://zwang4.github.io/tags/mobile-computing/</loc>
-      <lastmod>2025-10-27T00:00:00+00:00</lastmod>
-      <priority>0</priority>
-    </url>
-    
-  
-    
-    
-    <url>
-    
-      <loc>https://zwang4.github.io/tags/parallel-computing/</loc>
-      <lastmod>2018-10-25T00:00:00+01:00</lastmod>
-      <priority>0</priority>
-    </url>
-    
-  
-    
-    
-    <url>
-    
-      <loc>https://zwang4.github.io/project/</loc>
-      <lastmod>2025-10-27T00:00:00+00:00</lastmod>
-      <priority>0</priority>
-    </url>
-    
-  
-    
-    
-    <url>
-    
-      <loc>https://zwang4.github.io/publication_topics/</loc>
-      <lastmod>2026-11-30T00:00:00+00:00</lastmod>
-      <priority>0</priority>
-    </url>
-    
-  
-    
-    
-    <url>
-    
-      <loc>https://zwang4.github.io/publication_types/</loc>
-      <lastmod>2026-12-03T00:00:00+00:00</lastmod>
-      <priority>0</priority>
-    </url>
-    
-  
-    
-    
-    <url>
-    
-      <loc>https://zwang4.github.io/tags/runtime/</loc>
-      <lastmod>2025-10-27T00:00:00+00:00</lastmod>
-      <priority>0</priority>
-    </url>
-    
-  
-    
-    
-    <url>
-    
-      <loc>https://zwang4.github.io/tags/</loc>
-      <lastmod>2022-08-10T00:00:00+01:00</lastmod>
-      <priority>0</priority>
-    </url>
-    
-  
-    
-    
-    <url>
-    
-      <loc>https://zwang4.github.io/</loc>
-      <lastmod>2025-09-11T00:00:00+01:00</lastmod>
-      <priority>0</priority>
     </url>
     
   

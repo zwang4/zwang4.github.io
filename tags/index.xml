@@ -1,115 +1,83 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Tags on Zheng (Zane) Wang</title>
     <link>https://zwang4.github.io/tags/</link>
     <description>Recent content in Tags on Zheng (Zane) Wang</description>
-    <generator>Hugo -- gohugo.io</generator>
+    <generator>Hugo</generator>
     <language>en-gb</language>
     <copyright>&amp;copy; 2019</copyright>
-    <lastBuildDate>Wed, 10 Aug 2022 00:00:00 +0100</lastBuildDate>
-    
-	<atom:link href="https://zwang4.github.io/tags/index.xml" rel="self" type="application/rss+xml" />
-    
-    
-    <item>
-      <title>Artificial intelligence</title>
-      <link>https://zwang4.github.io/tags/artificial-intelligence/</link>
-      <pubDate>Wed, 10 Aug 2022 00:00:00 +0100</pubDate>
-      
-      <guid>https://zwang4.github.io/tags/artificial-intelligence/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>Bug-detection</title>
-      <link>https://zwang4.github.io/tags/bug-detection/</link>
-      <pubDate>Mon, 06 Apr 2020 00:00:00 +0100</pubDate>
-      
-      <guid>https://zwang4.github.io/tags/bug-detection/</guid>
-      <description></description>
-    </item>
-    
+    <lastBuildDate>Mon, 27 Oct 2025 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://zwang4.github.io/tags/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Compiler</title>
       <link>https://zwang4.github.io/tags/compiler/</link>
       <pubDate>Mon, 27 Oct 2025 00:00:00 +0000</pubDate>
-      
       <guid>https://zwang4.github.io/tags/compiler/</guid>
       <description></description>
     </item>
-    
-    <item>
-      <title>Data-center</title>
-      <link>https://zwang4.github.io/tags/data-center/</link>
-      <pubDate>Mon, 27 Apr 2015 00:00:00 +0100</pubDate>
-      
-      <guid>https://zwang4.github.io/tags/data-center/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>Energy-accouting</title>
-      <link>https://zwang4.github.io/tags/energy-accouting/</link>
-      <pubDate>Thu, 25 Oct 2018 00:00:00 +0100</pubDate>
-      
-      <guid>https://zwang4.github.io/tags/energy-accouting/</guid>
-      <description></description>
-    </item>
-    
     <item>
       <title>Energy-optimisation</title>
       <link>https://zwang4.github.io/tags/energy-optimisation/</link>
       <pubDate>Mon, 27 Oct 2025 00:00:00 +0000</pubDate>
-      
       <guid>https://zwang4.github.io/tags/energy-optimisation/</guid>
       <description></description>
     </item>
-    
-    <item>
-      <title>Machine learning</title>
-      <link>https://zwang4.github.io/tags/machine-learning/</link>
-      <pubDate>Wed, 25 Dec 2019 00:00:00 +0000</pubDate>
-      
-      <guid>https://zwang4.github.io/tags/machine-learning/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>Machine-learning</title>
-      <link>https://zwang4.github.io/tags/machine-learning/</link>
-      <pubDate>Wed, 25 Dec 2019 00:00:00 +0000</pubDate>
-      
-      <guid>https://zwang4.github.io/tags/machine-learning/</guid>
-      <description></description>
-    </item>
-    
     <item>
       <title>Mobile-computing</title>
       <link>https://zwang4.github.io/tags/mobile-computing/</link>
       <pubDate>Mon, 27 Oct 2025 00:00:00 +0000</pubDate>
-      
       <guid>https://zwang4.github.io/tags/mobile-computing/</guid>
       <description></description>
     </item>
-    
-    <item>
-      <title>Parallel-computing</title>
-      <link>https://zwang4.github.io/tags/parallel-computing/</link>
-      <pubDate>Thu, 25 Oct 2018 00:00:00 +0100</pubDate>
-      
-      <guid>https://zwang4.github.io/tags/parallel-computing/</guid>
-      <description></description>
-    </item>
-    
     <item>
       <title>Runtime</title>
       <link>https://zwang4.github.io/tags/runtime/</link>
       <pubDate>Mon, 27 Oct 2025 00:00:00 +0000</pubDate>
-      
       <guid>https://zwang4.github.io/tags/runtime/</guid>
       <description></description>
     </item>
-    
+    <item>
+      <title>Machine learning</title>
+      <link>https://zwang4.github.io/tags/machine-learning/</link>
+      <pubDate>Fri, 20 Oct 2023 00:00:00 +0000</pubDate>
+      <guid>https://zwang4.github.io/tags/machine-learning/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Artificial intelligence</title>
+      <link>https://zwang4.github.io/tags/artificial-intelligence/</link>
+      <pubDate>Wed, 10 Aug 2022 00:00:00 +0000</pubDate>
+      <guid>https://zwang4.github.io/tags/artificial-intelligence/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Bug-detection</title>
+      <link>https://zwang4.github.io/tags/bug-detection/</link>
+      <pubDate>Mon, 06 Apr 2020 00:00:00 +0000</pubDate>
+      <guid>https://zwang4.github.io/tags/bug-detection/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Energy-accouting</title>
+      <link>https://zwang4.github.io/tags/energy-accouting/</link>
+      <pubDate>Thu, 25 Oct 2018 00:00:00 +0000</pubDate>
+      <guid>https://zwang4.github.io/tags/energy-accouting/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Parallel-computing</title>
+      <link>https://zwang4.github.io/tags/parallel-computing/</link>
+      <pubDate>Thu, 25 Oct 2018 00:00:00 +0000</pubDate>
+      <guid>https://zwang4.github.io/tags/parallel-computing/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Data-center</title>
+      <link>https://zwang4.github.io/tags/data-center/</link>
+      <pubDate>Mon, 27 Apr 2015 00:00:00 +0000</pubDate>
+      <guid>https://zwang4.github.io/tags/data-center/</guid>
+      <description></description>
+    </item>
   </channel>
 </rss>

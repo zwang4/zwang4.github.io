@@ -1,196 +1,153 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>1 on Zheng (Zane) Wang</title>
     <link>https://zwang4.github.io/publication_topics/1/</link>
     <description>Recent content in 1 on Zheng (Zane) Wang</description>
-    <generator>Hugo -- gohugo.io</generator>
+    <generator>Hugo</generator>
     <language>en-gb</language>
     <copyright>&amp;copy; 2019</copyright>
-    <lastBuildDate>Sun, 03 May 2026 00:00:00 +0100</lastBuildDate>
-    
-	<atom:link href="https://zwang4.github.io/publication_topics/1/index.xml" rel="self" type="application/rss+xml" />
-    
-    
+    <lastBuildDate>Sun, 03 May 2026 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://zwang4.github.io/publication_topics/1/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Interpreter Memory Safety via Differential Fuzzing with a CHERI on Top</title>
       <link>https://zwang4.github.io/publication/ismm26/</link>
-      <pubDate>Sun, 03 May 2026 00:00:00 +0100</pubDate>
-      
+      <pubDate>Sun, 03 May 2026 00:00:00 +0000</pubDate>
       <guid>https://zwang4.github.io/publication/ismm26/</guid>
       <description></description>
     </item>
-    
     <item>
       <title>When Grammar Guides the Attack: Uncovering Control-Plane Vulnerabilities in LLMs with Structured Output</title>
       <link>https://zwang4.github.io/publication/ccs26/</link>
       <pubDate>Fri, 01 May 2026 00:00:00 +0000</pubDate>
-      
       <guid>https://zwang4.github.io/publication/ccs26/</guid>
       <description></description>
     </item>
-    
     <item>
       <title>Sweet or Sour CHERI: Performance Characterization of the Arm Morello Platform</title>
       <link>https://zwang4.github.io/publication/iiswc25/</link>
-      <pubDate>Wed, 20 Aug 2025 12:00:00 +0100</pubDate>
-      
+      <pubDate>Wed, 20 Aug 2025 12:00:00 +0000</pubDate>
       <guid>https://zwang4.github.io/publication/iiswc25/</guid>
       <description></description>
     </item>
-    
     <item>
       <title>MetaGuardian: Enhancing Voice Assistant Security through Advanced Acoustic Metamaterial</title>
       <link>https://zwang4.github.io/publication/mobicom25/</link>
-      <pubDate>Fri, 20 Jun 2025 12:00:00 +0100</pubDate>
-      
+      <pubDate>Fri, 20 Jun 2025 12:00:00 +0000</pubDate>
       <guid>https://zwang4.github.io/publication/mobicom25/</guid>
       <description></description>
     </item>
-    
     <item>
       <title>SecureMind: A Framework for Benchmarking Large Language Models in Memory Bug Detection and Repair</title>
       <link>https://zwang4.github.io/publication/ismm25/</link>
-      <pubDate>Sat, 03 May 2025 00:00:00 +0100</pubDate>
-      
+      <pubDate>Sat, 03 May 2025 00:00:00 +0000</pubDate>
       <guid>https://zwang4.github.io/publication/ismm25/</guid>
       <description></description>
     </item>
-    
     <item>
       <title>SCENARIO: User-Device Authentication on Smart IoTs Using Commodity RFID</title>
       <link>https://zwang4.github.io/publication/tdsc/</link>
       <pubDate>Fri, 20 Dec 2024 11:00:00 +0000</pubDate>
-      
       <guid>https://zwang4.github.io/publication/tdsc/</guid>
       <description></description>
     </item>
-    
     <item>
       <title>UPBEAT: Test Input Checks of Q# Quantum Libraries</title>
       <link>https://zwang4.github.io/publication/issta24/</link>
       <pubDate>Sun, 03 Mar 2024 00:00:00 +0000</pubDate>
-      
       <guid>https://zwang4.github.io/publication/issta24/</guid>
       <description></description>
     </item>
-    
     <item>
       <title>Combining Structured Static Code Information and Dynamic Symbolic Traces for Software Vulnerability Prediction</title>
       <link>https://zwang4.github.io/publication/icse24/</link>
       <pubDate>Sun, 14 Jan 2024 00:00:00 +0000</pubDate>
-      
       <guid>https://zwang4.github.io/publication/icse24/</guid>
       <description></description>
     </item>
-    
     <item>
       <title>A Generative and Mutational Approach for Synthesizing Bug-Exposing Test Cases to Guide Compiler Fuzzing</title>
       <link>https://zwang4.github.io/publication/fse23/</link>
-      <pubDate>Sat, 24 Jun 2023 00:00:00 +0100</pubDate>
-      
+      <pubDate>Sat, 24 Jun 2023 00:00:00 +0000</pubDate>
       <guid>https://zwang4.github.io/publication/fse23/</guid>
       <description></description>
     </item>
-    
     <item>
       <title>Combining Graph-based Learning with Automated Data Collection for Code Vulnerability Detection</title>
       <link>https://zwang4.github.io/publication/tifs20/</link>
       <pubDate>Wed, 18 Nov 2020 11:00:00 +0000</pubDate>
-      
       <guid>https://zwang4.github.io/publication/tifs20/</guid>
       <description></description>
     </item>
-    
     <item>
       <title>Semantics-aware Obfuscation Scheme Prediction for Binary</title>
       <link>https://zwang4.github.io/publication/csj20-2y/</link>
-      <pubDate>Tue, 29 Sep 2020 00:00:00 +0100</pubDate>
-      
+      <pubDate>Tue, 29 Sep 2020 00:00:00 +0000</pubDate>
       <guid>https://zwang4.github.io/publication/csj20-2y/</guid>
       <description></description>
     </item>
-    
     <item>
       <title>Compile-time Code Virtualization for Android Applications</title>
       <link>https://zwang4.github.io/publication/csj20/</link>
-      <pubDate>Mon, 30 Mar 2020 00:00:00 +0100</pubDate>
-      
+      <pubDate>Mon, 30 Mar 2020 00:00:00 +0000</pubDate>
       <guid>https://zwang4.github.io/publication/csj20/</guid>
       <description></description>
     </item>
-    
     <item>
       <title>Using Generative Adversarial Networks to Break and Protect Text Captchas</title>
       <link>https://zwang4.github.io/publication/tops20/</link>
       <pubDate>Wed, 08 Jan 2020 00:00:00 +0000</pubDate>
-      
       <guid>https://zwang4.github.io/publication/tops20/</guid>
       <description></description>
     </item>
-    
     <item>
       <title>Yet Another Text Captcha Solver: A Generative Adversarial Network Based Approach</title>
       <link>https://zwang4.github.io/publication/ccs18/</link>
       <pubDate>Wed, 04 Jul 2018 00:00:00 +0000</pubDate>
-      
       <guid>https://zwang4.github.io/publication/ccs18/</guid>
       <description></description>
     </item>
-    
     <item>
       <title>A Video-based Attack for Android Pattern Lock</title>
       <link>https://zwang4.github.io/publication/tops18/</link>
-      <pubDate>Thu, 28 Jun 2018 00:00:00 +0100</pubDate>
-      
+      <pubDate>Thu, 28 Jun 2018 00:00:00 +0000</pubDate>
       <guid>https://zwang4.github.io/publication/tops18/</guid>
       <description></description>
     </item>
-    
     <item>
       <title>Find Me A Safe Zone: A Countermeasure for Channel State Information Based Attacks</title>
       <link>https://zwang4.github.io/publication/csj18--2/</link>
       <pubDate>Tue, 02 Jan 2018 00:00:00 +0000</pubDate>
-      
       <guid>https://zwang4.github.io/publication/csj18--2/</guid>
       <description></description>
     </item>
-    
     <item>
       <title>Enhance virtual-machine-based code obfuscation security through dynamic bytecode scheduling</title>
       <link>https://zwang4.github.io/publication/csj18/</link>
       <pubDate>Mon, 01 Jan 2018 00:00:00 +0000</pubDate>
-      
       <guid>https://zwang4.github.io/publication/csj18/</guid>
       <description></description>
     </item>
-    
     <item>
       <title>Cracking Android Pattern Lock in Five Attempts</title>
       <link>https://zwang4.github.io/publication/ndss17/</link>
-      <pubDate>Thu, 28 Sep 2017 00:00:00 +0100</pubDate>
-      
+      <pubDate>Thu, 28 Sep 2017 00:00:00 +0000</pubDate>
       <guid>https://zwang4.github.io/publication/ndss17/</guid>
       <description></description>
     </item>
-    
     <item>
       <title>SEEAD: A Semantic-based Approach for Automatic Binary Code De-obfuscation</title>
       <link>https://zwang4.github.io/publication/trustcom17/</link>
       <pubDate>Sun, 01 Jan 2017 00:00:00 +0000</pubDate>
-      
       <guid>https://zwang4.github.io/publication/trustcom17/</guid>
       <description></description>
     </item>
-    
     <item>
       <title>Exploiting Dynamic Scheduling for VM-Based Code Obfuscation</title>
       <link>https://zwang4.github.io/publication/truscom16/</link>
-      <pubDate>Thu, 01 Sep 2016 00:00:00 +0100</pubDate>
-      
+      <pubDate>Thu, 01 Sep 2016 00:00:00 +0000</pubDate>
       <guid>https://zwang4.github.io/publication/truscom16/</guid>
       <description></description>
     </item>
-    
   </channel>
 </rss>

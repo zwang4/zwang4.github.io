@@ -1,119 +1,90 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Homes on Zheng (Zane) Wang</title>
     <link>https://zwang4.github.io/home/</link>
     <description>Recent content in Homes on Zheng (Zane) Wang</description>
-    <generator>Hugo -- gohugo.io</generator>
+    <generator>Hugo</generator>
     <language>en-gb</language>
     <copyright>&amp;copy; 2019</copyright>
-    <lastBuildDate>Thu, 11 Sep 2025 00:00:00 +0100</lastBuildDate>
-    
-	<atom:link href="https://zwang4.github.io/home/index.xml" rel="self" type="application/rss+xml" />
-    
-    
+    <lastBuildDate>Sun, 01 Nov 2026 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://zwang4.github.io/home/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title></title>
       <link>https://zwang4.github.io/home/about/</link>
-      <pubDate>Thu, 11 Sep 2025 00:00:00 +0100</pubDate>
-      
+      <pubDate>Thu, 11 Sep 2025 00:00:00 +0000</pubDate>
       <guid>https://zwang4.github.io/home/about/</guid>
-      <description>I work to make software development easier and more accessible, so that every programmer can easily write, maintain, and optimise software. I am interested in solving real-world problems by building working prototypes to be tested in real-life environments and real computing hardware using realistic workloads. I lead the Intelligent Systems Software Lab.
-Research interests  Program optimisation and analysis: Designing new compiler and operating system algorithms to improve application performance and energy efficiency.</description>
+      <description>&lt;p&gt;I work to make software development easier and more accessible, so that every programmer can easily write, maintain, and optimise software. I am interested in solving real-world problems by building working prototypes to be tested in real-life environments and real computing hardware using realistic workloads. I lead the &lt;a href=&#34;https://issl-uk.com&#34; target=&#34;_blank&#34;&gt;Intelligent Systems Software Lab&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;h2 id=&#34;research-interests&#34;&gt;Research interests&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;strong&gt;Program optimisation and analysis:&lt;/strong&gt; Designing new compiler and operating system algorithms to improve application performance and energy efficiency.&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Software testing and reliability:&lt;/strong&gt; Using machine learning and program analysis to detect bugs and improve software robustness. Our recent work has identified 200+ bugs in real-world projects.&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Accelerating deep learning models:&lt;/strong&gt; Collaborating with industrial partners to make the training and deployment of deep learning models more efficient and widely accessible.&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Applied machine learning:&lt;/strong&gt; Applying ML to domains like natural language processing, data mining, and wireless sensing.&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;I maintain &lt;a href=&#34;https://github.com/zwang4/awesome-machine-learning-in-compilers&#34; target=&#34;_blank&#34;&gt;a list of must-read research papers on machine learning in compilers&lt;/a&gt;.&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>News</title>
       <link>https://zwang4.github.io/home/news/</link>
       <pubDate>Wed, 13 Mar 2024 00:00:00 +0000</pubDate>
-      
       <guid>https://zwang4.github.io/home/news/</guid>
-      <description> [Jan, 2025] PROM received a distingusished paper award at CGO 2025 [Oct, 2024] Congratulations to Xiaoyang and Huanting winning the AI SuperConnector Award; Each is given a £20K seed fund to commercialise their research. [March, 2024] Received CGO 2024 Test-of-time Award for my CGO&amp;rsquo;13 paper; selected as a paper that was published 10 &amp;ndash; 12 years prior and has had a lasting impact on the field.  </description>
+      <description>&lt;ul&gt;&#xA;&lt;li&gt;[Jan, 2025] PROM received a distingusished paper award at &lt;a href=&#34;https://2025.cgo.org/&#34; target=&#34;_blank&#34;&gt;CGO 2025&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;[Oct, 2024] Congratulations to Xiaoyang and Huanting winning the &lt;a href=&#34;https://aisuperconnector.com/&#34; target=&#34;_blank&#34;&gt;AI SuperConnector Award&lt;/a&gt;; Each is given a £20K seed fund to commercialise their research.&lt;/li&gt;&#xA;&lt;li&gt;[March, 2024] Received CGO 2024 Test-of-time Award for my CGO&#39;13 paper; selected as a paper that was published 10 &amp;ndash; 12 years prior and has had a lasting impact on the field.&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
     </item>
-    
     <item>
       <title>Research Team</title>
       <link>https://zwang4.github.io/home/team/</link>
       <pubDate>Tue, 03 Dec 2024 00:00:00 +0000</pubDate>
-      
       <guid>https://zwang4.github.io/home/team/</guid>
-      <description>For more information, see the group page.
-Research Fellows  Xiaoyang Sun Naijia Liu Vishal Sharma (KTP Associate)  PhD Students  Patrick Lenihan, 10 / 2021 - (Funded by School of Computing DTP Scholarship); Beite Yang, 10 / 2021 - (under examination); Huawei Zhang, 10 / 2023 - (Funded by DTP scholarship); Ce Yang, 10 / 2023 - Xiao Qin, 10 / 2024 - Yassine Marzouk, 10 / 2025 - (Funded by DLA Case studentship) Serena Ma, 09 / 2026 - Fan Zhang, 10 / 2026 - (Funded by School of Computer Science studentship; co-advised with Chunwei Xia) Tianmin Hu, 04 / 2026 - (visting PhD student) Xiaoyu Gao, 10 / 2026 - (visiting PhD student) Bowen Li, 02 / 2027 - (visiting PhD student)  Research Assistants and Software Engineers  Yuhang Wu JInyi Fan  Alumni  Jingzhi Gong 2023-2025 - now Research Associate at KCL Huanting Wang, 10 / 2021 - 09 / 2025 - now Research Fellow at University of Leeds Ying Wu, 01 / 2021 - 09 / 2025 - now Assistant Professor at Fujian Agriculture and Forestry University Shenghao Qiu, 10 / 2020 - 09 / 2025 - now Research Fellow in University of York Jiayu Zhao, 10 / 2020 - 05 / 2025 - now with Huawei Cambridge Lab Chunwei Xia 05 / 2023 - 09 / 2024 - now Lecturer at University of Leeds Xiaoyang Sun 10 / 2019 - 11 / 2023 - now Research Fellow at University of Leeds Yiming Wang Visiting PhD Student 2023 - 2024 Rodrigo Caetano Rocha 10 / 2016 - 07 / 2021 - now Senior Researcher at Huawei Edinburgh Lab Ben Taylor (PhD Student) - firt job: Transport for the North Vicent Sanz Marco (PDRA) - Assistant professor at Osaka University, Japan Volker Seeker (PDRA) - now with Meta AI Guixin Ye - now associate professor; Best paper award nomination at CCS 2018, ACM China Best PhD Dissertation Award (Shaanxi Province).</description>
+      <description>&lt;p&gt;&lt;img src=&#34;https://zwang4.github.io/img/group2.jpg&#34; alt=&#34;Meet the team&#34;&gt;&lt;/p&gt;&#xA;&lt;p&gt;For more information, see the &lt;a href=&#34;https://issl-uk.com&#34; target=&#34;_blank&#34;&gt;group page&lt;/a&gt;.&lt;/p&gt;&#xA;&lt;h2 id=&#34;research-fellows&#34;&gt;Research Fellows&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://xshaun.github.io/&#34; target=&#34;_blank&#34;&gt;Xiaoyang Sun&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://www.linkedin.com/in/naijia-liu-2b5078196&#34; target=&#34;_blank&#34;&gt;Naijia Liu&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;Vishal Sharma (KTP Associate)&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h2 id=&#34;phd-students&#34;&gt;PhD Students&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;Patrick Lenihan, 10 / 2021 - (Funded by School of Computing DTP Scholarship);&lt;/li&gt;&#xA;&lt;li&gt;Beite Yang, 10 / 2021 -  (under examination);&lt;/li&gt;&#xA;&lt;li&gt;Huawei Zhang, 10 / 2023 - (Funded by DTP scholarship);&lt;/li&gt;&#xA;&lt;li&gt;Ce Yang, 10 / 2023 -&lt;/li&gt;&#xA;&lt;li&gt;Xiao Qin, 10 / 2024 -&lt;/li&gt;&#xA;&lt;li&gt;Yassine Marzouk, 10 / 2025 - (Funded by DLA Case studentship)&lt;/li&gt;&#xA;&lt;li&gt;Serena Ma,  09 / 2026 -&lt;/li&gt;&#xA;&lt;li&gt;Fan Zhang, 10 / 2026 - (Funded by School of Computer Science studentship; co-advised with Chunwei Xia)&lt;/li&gt;&#xA;&lt;li&gt;Tianmin Hu, 04 / 2026 - (visting PhD student)&lt;/li&gt;&#xA;&lt;li&gt;Xiaoyu Gao, 10 / 2026 - (visiting PhD student)&lt;/li&gt;&#xA;&lt;li&gt;Bowen Li, 02 / 2027 - (visiting PhD student)&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h2 id=&#34;research-assistants-and-software-engineers&#34;&gt;Research Assistants and Software Engineers&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://www.linkedin.com/in/yuhang-wu-003009231/?originalSubdomain=uk&#34; target=&#34;_blank&#34;&gt;Yuhang Wu&lt;/a&gt;&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://www.linkedin.com/in/jinyi-fan-07a1502b5/?originalSubdomain=uk&#34; target=&#34;_blank&#34;&gt;JInyi Fan&lt;/a&gt;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;h2 id=&#34;alumni&#34;&gt;Alumni&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://gjz78910.github.io/&#34; target=&#34;_blank&#34;&gt;Jingzhi Gong&lt;/a&gt; 2023-2025 - now Research Associate at KCL&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://huantwang.github.io/&#34; target=&#34;_blank&#34;&gt;Huanting Wang&lt;/a&gt;, 10 / 2021 - 09 / 2025 - now Research Fellow at University of Leeds&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://scholar.google.com/citations?hl=en&amp;amp;user=wlRWmIcAAAAJ&#34; target=&#34;_blank&#34;&gt;Ying Wu&lt;/a&gt;, 01 / 2021 - 09 / 2025 - now Assistant Professor at Fujian Agriculture and Forestry University&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://scholar.google.com/citations?user=E9xvnwcAAAAJ&amp;amp;hl=en&#34; target=&#34;_blank&#34;&gt;Shenghao Qiu&lt;/a&gt;, 10 / 2020 - 09 / 2025 -  now Research Fellow in University of York&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://eps.leeds.ac.uk/computing/pgr/8570/jiayu-zhao&#34; target=&#34;_blank&#34;&gt;Jiayu Zhao&lt;/a&gt;, 10 / 2020 -  05 / 2025 - now with Huawei Cambridge Lab&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://eps.leeds.ac.uk/computing/staff/13564/chunwei-xia&#34; target=&#34;_blank&#34;&gt;Chunwei Xia&lt;/a&gt; 05 / 2023  - 09 / 2024 - now Lecturer at University of Leeds&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://xshaun.github.io/&#34; target=&#34;_blank&#34;&gt;Xiaoyang Sun&lt;/a&gt; 10 / 2019 - 11 / 2023 - now Research Fellow at University of Leeds&lt;/li&gt;&#xA;&lt;li&gt;Yiming Wang Visiting PhD Student 2023 - 2024&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;http://rcor.me/&#34; target=&#34;_blank&#34;&gt;Rodrigo Caetano Rocha&lt;/a&gt; 10 / 2016 - 07 / 2021 - now Senior Researcher at Huawei Edinburgh Lab&lt;/li&gt;&#xA;&lt;li&gt;Ben Taylor (PhD Student) - firt job: Transport for the North&lt;/li&gt;&#xA;&lt;li&gt;Vicent Sanz Marco (PDRA) - Assistant professor at Osaka University, Japan&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;http://www.volkerseeker.com/&#34; target=&#34;_blank&#34;&gt;Volker Seeker&lt;/a&gt; (PDRA) - now with Meta AI&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://ist.nwu.edu.cn/info/1019/1692.htm&#34; target=&#34;_blank&#34;&gt;Guixin Ye&lt;/a&gt; - now associate professor; Best paper award nomination at CCS 2018, ACM China Best PhD Dissertation Award (Shaanxi Province).&lt;/li&gt;&#xA;&lt;li&gt;William Ogilvie 09 / 2014 - 01 / 2018 (PhD student, co-supervised with &lt;a href=&#34;http://homepages.inf.ed.ac.uk/hleather/&#34; target=&#34;_blank&#34;&gt;Hugh Leather&lt;/a&gt; from the University of Edinburgh) - first job: Amazon; ACM SRC Gold Medal recipient&lt;/li&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://lancasterjie.github.io/home/&#34; target=&#34;_blank&#34;&gt;Jie Ren&lt;/a&gt; (Visiting PhD student, 09 / 2015 - 03 / 2016, visiting scholar, 03/2019 - 03/2020) - Now Associate Professor at ShaanXi Normal University, China&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
     </item>
-    
     <item>
       <title>Awards and Recognition</title>
       <link>https://zwang4.github.io/home/awards/</link>
       <pubDate>Thu, 07 Dec 2023 00:00:00 +0000</pubDate>
-      
       <guid>https://zwang4.github.io/home/awards/</guid>
-      <description>HiPEAC Tech Transfer Award 2025 CGO 2025 Distinguished Paper Award CGO 2024 Test-of-Time Award Named among Standford World&amp;rsquo;s Top 2% Scientists 2020, 2021, 2022, 2023, 2024, 2025 Facebook research award, 2021 Best Paper Award: ACM/IEEE PACT 2010, ACM/IEEE CGO 2017, ACM/IEEE PACT 2017, ACM/IEEE CGO 2019 Best Paper Nomination: ACM SC 2023, ACM CCS 2018, ACM SenSys 2019 Best Presentation Award: ACM/IEEE PACT 2010, ACM/IEEE CGO 2013 HiPEAC Paper Award: ASPLOS 2024, PLDI 2021, PLDI 2020, PLDI 2009 - for &amp;ldquo;publishing their work at conferences in which Europe is not strongly represented&amp;rdquo; IBM Bravo!</description>
+      <description>&lt;ul&gt;&#xA;&lt;li&gt;&lt;a href=&#34;https://www.hipeac.net/awards/tech-transfer&#34; target=&#34;_blank&#34;&gt;HiPEAC Tech Transfer Award&lt;/a&gt; 2025&lt;/li&gt;&#xA;&lt;li&gt;CGO 2025 Distinguished Paper Award&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;CGO 2024 Test-of-Time Award&lt;/strong&gt;&lt;/li&gt;&#xA;&lt;li&gt;Named among Standford World&amp;rsquo;s Top 2% Scientists 2020, 2021, 2022, 2023, 2024, 2025&lt;/li&gt;&#xA;&lt;li&gt;Facebook research award, 2021&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Best Paper Award&lt;/strong&gt;: ACM/IEEE PACT 2010, ACM/IEEE CGO 2017, ACM/IEEE PACT 2017, ACM/IEEE CGO 2019&lt;/li&gt;&#xA;&lt;li&gt;Best Paper Nomination: ACM SC 2023, ACM CCS 2018, ACM SenSys 2019&lt;/li&gt;&#xA;&lt;li&gt;Best Presentation Award: ACM/IEEE PACT 2010, ACM/IEEE CGO 2013&lt;/li&gt;&#xA;&lt;li&gt;HiPEAC Paper Award: ASPLOS 2024, PLDI 2021, PLDI 2020, PLDI 2009  - for &amp;ldquo;publishing their work at conferences in which Europe is not strongly represented&amp;rdquo;&lt;/li&gt;&#xA;&lt;li&gt;IBM Bravo! Award for outstanding technical contribution to Software Development Toolkit for IBM CELL BroadBand Engine Processor, IBM: 2007&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
     </item>
-    
     <item>
       <title>Recent Publications</title>
       <link>https://zwang4.github.io/home/publications/</link>
-      <pubDate>Thu, 20 Jul 2023 00:00:00 +0100</pubDate>
-      
+      <pubDate>Thu, 20 Jul 2023 00:00:00 +0000</pubDate>
       <guid>https://zwang4.github.io/home/publications/</guid>
       <description></description>
     </item>
-    
     <item>
       <title>Selected Publications</title>
       <link>https://zwang4.github.io/home/publications_selected/</link>
-      <pubDate>Wed, 20 Apr 2016 00:00:00 +0100</pubDate>
-      
+      <pubDate>Wed, 20 Apr 2016 00:00:00 +0000</pubDate>
       <guid>https://zwang4.github.io/home/publications_selected/</guid>
-      <description>Google Scholar | Completed List @ Lancaster University Publication Portal | DBLP</description>
+      <description>&lt;p&gt;&lt;a href=&#34;http://scholar.google.co.uk/citations?hl=en&amp;amp;user=qJ7ZKG8AAAAJ&#34; target=&#34;_blank&#34;&gt;Google Scholar&lt;/a&gt; | &lt;a href=&#34;http://www.lancaster.ac.uk/scc/about-us/people/zheng-wang&#34; target=&#34;_blank&#34;&gt;Completed List @ Lancaster University Publication Portal&lt;/a&gt; | &lt;a href=&#34;https://dblp.uni-trier.de/pers/hd/w/Wang_0001:Zheng&#34; target=&#34;_blank&#34;&gt;DBLP&lt;/a&gt;&lt;/p&gt;</description>
     </item>
-    
     <item>
       <title>Services</title>
       <link>https://zwang4.github.io/home/services/</link>
       <pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate>
-      
       <guid>https://zwang4.github.io/home/services/</guid>
-      <description>Professional Services  Guest Editor: Elsevier Journal of Computer Languages; CCF Transactions on High Performance Computing. Program/General (Co-)Chair: CGO 2027; ICAC 2024–2026; COSMIC @ CGO (2019, 2017, 2015, 2013); HiPEAC Thematic Sessions (2013, 2016). Track Co-Chair: The ACM Web Conference (WWW) 2026. Workshop Co-Chair: MobiSys 2023. Artifact Evaluation Chair: PACT 2016. Lightning Talk Chair: PLDI 2017.
- Program Committee Member (Area Chair and Senior PC):
- 2025–2027 and recurring services: SC (2027); ISPASS (2027); IPDPS (2019–2023, 2025–2027); ICML (2027, Area Chair); NeurIPS (2026, Area Chair); KDD (2026–2027, Area Chair); AAAI (2026–2027, Senior PC); IJCAI (2019–2027, Area Chair); PAKDD (2026–2027, Area Chair); EuroMLSys (2022–2026); Euro-Par (2026); LCTES (2021, 2023, 2026); CGO (2020, 2022, 2024–2026); ISCA (2025); PPoPP (2020, 2025); CCGrid (2025); COLING (2018, 2025).</description>
+      <description>&lt;h2 id=&#34;professional-services&#34;&gt;Professional Services&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;strong&gt;Guest Editor:&lt;/strong&gt; Elsevier &lt;em&gt;Journal of Computer Languages&lt;/em&gt;; &lt;em&gt;CCF Transactions on High Performance Computing&lt;/em&gt;.&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Program/General (Co-)Chair:&lt;/strong&gt; &lt;a href=&#34;https://conf.researchr.org/home/cgo-2027&#34; target=&#34;_blank&#34;&gt;CGO 2027&lt;/a&gt;; &lt;a href=&#34;https://cacsuk.co.uk/icac/&#34; target=&#34;_blank&#34;&gt;ICAC 2024–2026&lt;/a&gt;; COSMIC @ CGO (&lt;a href=&#34;http://workshops.inf.ed.ac.uk/cosmic/&#34; target=&#34;_blank&#34;&gt;2019&lt;/a&gt;, &lt;a href=&#34;http://workshops.inf.ed.ac.uk/cosmic/cosmic17/&#34; target=&#34;_blank&#34;&gt;2017&lt;/a&gt;, &lt;a href=&#34;http://workshops.inf.ed.ac.uk/cosmic/cosmic15/index.html&#34; target=&#34;_blank&#34;&gt;2015&lt;/a&gt;, &lt;a href=&#34;http://workshops.inf.ed.ac.uk/cosmic/&#34; target=&#34;_blank&#34;&gt;2013&lt;/a&gt;); HiPEAC Thematic Sessions (2013, 2016).&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Track Co-Chair:&lt;/strong&gt; &lt;a href=&#34;https://www2026.thewebconf.org/&#34; target=&#34;_blank&#34;&gt;The ACM Web Conference (WWW) 2026&lt;/a&gt;.&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Workshop Co-Chair:&lt;/strong&gt; &lt;a href=&#34;https://www.sigmobile.org/mobisys/2023/&#34; target=&#34;_blank&#34;&gt;MobiSys 2023&lt;/a&gt;.&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Artifact Evaluation Chair:&lt;/strong&gt; &lt;a href=&#34;http://pactconf.org/&#34; target=&#34;_blank&#34;&gt;PACT 2016&lt;/a&gt;.&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Lightning Talk Chair:&lt;/strong&gt; &lt;a href=&#34;https://pldi17.sigplan.org/home&#34; target=&#34;_blank&#34;&gt;PLDI 2017&lt;/a&gt;.&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Program Committee Member&lt;/strong&gt; (Area Chair and Senior PC):&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&lt;strong&gt;2025–2027 and recurring services:&lt;/strong&gt;&#xA;&lt;a href=&#34;https://supercomputing.org/&#34; target=&#34;_blank&#34;&gt;SC&lt;/a&gt; (2027);&#xA;&lt;a href=&#34;https://ispass.org/&#34; target=&#34;_blank&#34;&gt;ISPASS&lt;/a&gt; (2027);&#xA;&lt;a href=&#34;https://www.ipdps.org/&#34; target=&#34;_blank&#34;&gt;IPDPS&lt;/a&gt; (2019–2023, 2025–2027);&#xA;&lt;a href=&#34;https://icml.cc/&#34; target=&#34;_blank&#34;&gt;ICML&lt;/a&gt; (2027, Area Chair);&#xA;&lt;a href=&#34;https://neurips.cc/&#34; target=&#34;_blank&#34;&gt;NeurIPS&lt;/a&gt; (2026, Area Chair);&#xA;&lt;a href=&#34;https://kdd2027.kdd.org/&#34; target=&#34;_blank&#34;&gt;KDD&lt;/a&gt; (2026–2027, Area Chair);&#xA;&lt;a href=&#34;https://aaai.org/&#34; target=&#34;_blank&#34;&gt;AAAI&lt;/a&gt; (2026–2027, Senior PC);&#xA;&lt;a href=&#34;https://www.ijcai.org/&#34; target=&#34;_blank&#34;&gt;IJCAI&lt;/a&gt; (2019–2027, Area Chair);&#xA;&lt;a href=&#34;https://www.pakdd2026.org/&#34; target=&#34;_blank&#34;&gt;PAKDD&lt;/a&gt; (2026–2027, Area Chair);&#xA;&lt;a href=&#34;https://euromlsys.eu/&#34; target=&#34;_blank&#34;&gt;EuroMLSys&lt;/a&gt; (2022–2026);&#xA;&lt;a href=&#34;https://2026.euro-par.org/&#34; target=&#34;_blank&#34;&gt;Euro-Par&lt;/a&gt; (2026);&#xA;&lt;a href=&#34;https://conf.researchr.org/series/LCTES&#34; target=&#34;_blank&#34;&gt;LCTES&lt;/a&gt; (2021, 2023, 2026);&#xA;&lt;a href=&#34;https://conf.researchr.org/series/cgo&#34; target=&#34;_blank&#34;&gt;CGO&lt;/a&gt; (2020, 2022, 2024–2026);&#xA;&lt;a href=&#34;https://iscaconf.org/isca2025/&#34; target=&#34;_blank&#34;&gt;ISCA&lt;/a&gt; (2025);&#xA;&lt;a href=&#34;https://ppopp25.sigplan.org/&#34; target=&#34;_blank&#34;&gt;PPoPP&lt;/a&gt; (2020, 2025);&#xA;&lt;a href=&#34;https://site.uit.no/ccgrid2025/&#34; target=&#34;_blank&#34;&gt;CCGrid&lt;/a&gt; (2025);&#xA;&lt;a href=&#34;https://coling2025.org/&#34; target=&#34;_blank&#34;&gt;COLING&lt;/a&gt; (2018, 2025).&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;2020–2024:&lt;/strong&gt;&#xA;&lt;a href=&#34;https://conf.researchr.org/track/cgo-2024/cgo-2024-student-research-competition&#34; target=&#34;_blank&#34;&gt;ACM Student Research Competition @ CGO&lt;/a&gt; (2024);&#xA;&lt;a href=&#34;https://www.dac.com/&#34; target=&#34;_blank&#34;&gt;DAC&lt;/a&gt; (2024);&#xA;&lt;a href=&#34;https://conf.researchr.org/home/issta-2024&#34; target=&#34;_blank&#34;&gt;ISSTA&lt;/a&gt; (2024);&#xA;&lt;a href=&#34;https://accml.dcs.gla.ac.uk/&#34; target=&#34;_blank&#34;&gt;AccML&lt;/a&gt; (2023–2024);&#xA;&lt;a href=&#34;https://aaclweb.org/&#34; target=&#34;_blank&#34;&gt;AACL&lt;/a&gt; (2020, 2022–2023);&#xA;&lt;a href=&#34;https://2023.aclweb.org/&#34; target=&#34;_blank&#34;&gt;ACL&lt;/a&gt; (2019, 2023);&#xA;&lt;a href=&#34;https://2022.emnlp.org/&#34; target=&#34;_blank&#34;&gt;EMNLP&lt;/a&gt; (2021–2022);&#xA;&lt;a href=&#34;https://hips2022.github.io/&#34; target=&#34;_blank&#34;&gt;HIPS&lt;/a&gt; (2022);&#xA;&lt;a href=&#34;https://aaai.org/conference/aaai/aaai-22/&#34; target=&#34;_blank&#34;&gt;AAAI&lt;/a&gt; (2022);&#xA;MLSH @ PACT (2020);&#xA;IEEE TPDS Special Section on Parallel and Distributed Computing Techniques for AI, ML and DL (2020);&#xA;Challenge (2020).&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;Earlier:&lt;/strong&gt;&#xA;NPC (2018–2019);&#xA;Aorta @ ECOOP (2019);&#xA;ICAC (2018–2019);&#xA;PACT (2018);&#xA;ICPADS (2009, 2018);&#xA;INFOCOMP (2018);&#xA;ParCo (2015, 2017);&#xA;CC (2016);&#xA;ERPP (2015);&#xA;ML4PL (2015);&#xA;ICPP-EMS (2015);&#xA;PASA (2013–2014);&#xA;ITCS (2011–2012).&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&lt;strong&gt;External Review Committee Member:&lt;/strong&gt; CGO (2015, 2018); PLDI (2014); HPCA (2015); HiPEAC (2011).&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
     </item>
-    
     <item>
       <title>Research Projects</title>
       <link>https://zwang4.github.io/home/projects/</link>
       <pubDate>Wed, 20 Dec 2023 00:00:00 +0000</pubDate>
-      
       <guid>https://zwang4.github.io/home/projects/</guid>
       <description></description>
     </item>
-    
     <item>
       <title>Teaching</title>
       <link>https://zwang4.github.io/home/teaching/</link>
-      <pubDate>Mon, 04 Sep 2023 00:00:00 +0100</pubDate>
-      
+      <pubDate>Mon, 04 Sep 2023 00:00:00 +0000</pubDate>
       <guid>https://zwang4.github.io/home/teaching/</guid>
-      <description> Teaching  XJCO1211 Computer Architecture, 2023- XJCO1921 Programming Project, 2021-  </description>
+      <description>&lt;h2 id=&#34;teaching&#34;&gt;Teaching&lt;/h2&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;XJCO1211 Computer Architecture, 2023-&lt;/li&gt;&#xA;&lt;li&gt;XJCO1921 Programming Project, 2021-&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
     </item>
-    
     <item>
       <title>Biography</title>
       <link>https://zwang4.github.io/home/bio/</link>
       <pubDate>Mon, 04 Dec 2023 00:00:00 +0000</pubDate>
-      
       <guid>https://zwang4.github.io/home/bio/</guid>
-      <description> July 2019 - , Professor, School of Computer Science, University of Leeds September 2013 - July 2019, Senior Lecturer (Lecturer prior 2017), School of Computing and Communications, Lancaster University. 2012 - 2013, Research Associate, the University of Edinbugh. 2007 - 2011, PhD Student, the University of Edinburgh. Nominated for BCS Distinguished Dissertation Award; 2005 - 2007, Research Staff member, IBM China Research Lab  </description>
+      <description>&lt;ul&gt;&#xA;&lt;li&gt;July 2019 - , Professor, School of Computer Science, University of Leeds&lt;/li&gt;&#xA;&lt;li&gt;September 2013 - July 2019, Senior Lecturer (Lecturer prior 2017), School of Computing and Communications, Lancaster University.&lt;/li&gt;&#xA;&lt;li&gt;2012 - 2013, Research Associate, the University of Edinbugh.&lt;/li&gt;&#xA;&lt;li&gt;2007 - 2011, PhD Student, the University of Edinburgh. Nominated for BCS Distinguished Dissertation Award;&lt;/li&gt;&#xA;&lt;li&gt;2005 - 2007, Research Staff member, IBM China Research Lab&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
     </item>
-    
     <item>
       <title>Contact</title>
       <link>https://zwang4.github.io/home/contact/</link>
       <pubDate>Wed, 20 Dec 2023 00:00:00 +0000</pubDate>
-      
       <guid>https://zwang4.github.io/home/contact/</guid>
       <description></description>
     </item>
-    
   </channel>
 </rss>

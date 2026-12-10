@@ -1,70 +1,55 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Artificial intelligence on Zheng (Zane) Wang</title>
     <link>https://zwang4.github.io/tags/artificial-intelligence/</link>
     <description>Recent content in Artificial intelligence on Zheng (Zane) Wang</description>
-    <generator>Hugo -- gohugo.io</generator>
+    <generator>Hugo</generator>
     <language>en-gb</language>
     <copyright>&amp;copy; 2019</copyright>
-    <lastBuildDate>Wed, 10 Aug 2022 00:00:00 +0100</lastBuildDate>
-    
-	<atom:link href="https://zwang4.github.io/tags/artificial-intelligence/index.xml" rel="self" type="application/rss+xml" />
-    
-    
+    <lastBuildDate>Wed, 10 Aug 2022 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://zwang4.github.io/tags/artificial-intelligence/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Modernise Compiler Technology through Deep Learning</title>
       <link>https://zwang4.github.io/project/deepcompiler/</link>
-      <pubDate>Wed, 10 Aug 2022 00:00:00 +0100</pubDate>
-      
+      <pubDate>Wed, 10 Aug 2022 00:00:00 +0000</pubDate>
       <guid>https://zwang4.github.io/project/deepcompiler/</guid>
-      <description></description>
+      <description>EPSRC, PI, 2023 - 2025</description>
     </item>
-    
     <item>
       <title>Compiler Optimisation for ARM Big.LITTLE Architecture</title>
       <link>https://zwang4.github.io/project/hs/</link>
-      <pubDate>Tue, 26 Oct 2021 00:00:00 +0100</pubDate>
-      
+      <pubDate>Tue, 26 Oct 2021 00:00:00 +0000</pubDate>
       <guid>https://zwang4.github.io/project/hs/</guid>
-      <description></description>
+      <description>Industry, PI, 2021 - 2024</description>
     </item>
-    
     <item>
       <title>Accelerating DNNs on GPUs</title>
       <link>https://zwang4.github.io/project/fb/</link>
-      <pubDate>Wed, 06 Oct 2021 00:00:00 +0100</pubDate>
-      
+      <pubDate>Wed, 06 Oct 2021 00:00:00 +0000</pubDate>
       <guid>https://zwang4.github.io/project/fb/</guid>
-      <description></description>
+      <description>Facebook (Meta) Faculty Award, PI, 2021 - 2024</description>
     </item>
-    
     <item>
       <title>Accelerate large-scale deep learning model inference for natural language processing</title>
       <link>https://zwang4.github.io/project/air2/</link>
       <pubDate>Mon, 26 Oct 2020 00:00:00 +0000</pubDate>
-      
       <guid>https://zwang4.github.io/project/air2/</guid>
-      <description></description>
+      <description>Industry, PI, 2021 - 2022</description>
     </item>
-    
     <item>
       <title>Automated Distributed Deep Learning Model Generation</title>
       <link>https://zwang4.github.io/project/air1/</link>
       <pubDate>Mon, 26 Oct 2020 00:00:00 +0000</pubDate>
-      
       <guid>https://zwang4.github.io/project/air1/</guid>
-      <description></description>
+      <description>Industry, PI, 2021 - 2022</description>
     </item>
-    
     <item>
       <title>Socially Responsible AI for Distributed Autonomous Systems</title>
       <link>https://zwang4.github.io/project/whiterose/</link>
       <pubDate>Sat, 28 Dec 2019 00:00:00 +0000</pubDate>
-      
       <guid>https://zwang4.github.io/project/whiterose/</guid>
-      <description></description>
+      <description>White Rose Collaboration Grant, CoI, 2020 - 2021</description>
     </item>
-    
   </channel>
 </rss>

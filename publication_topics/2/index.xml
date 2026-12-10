@@ -1,277 +1,216 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>2 on Zheng (Zane) Wang</title>
     <link>https://zwang4.github.io/publication_topics/2/</link>
     <description>Recent content in 2 on Zheng (Zane) Wang</description>
-    <generator>Hugo -- gohugo.io</generator>
+    <generator>Hugo</generator>
     <language>en-gb</language>
     <copyright>&amp;copy; 2019</copyright>
     <lastBuildDate>Thu, 03 Dec 2026 00:00:00 +0000</lastBuildDate>
-    
-	<atom:link href="https://zwang4.github.io/publication_topics/2/index.xml" rel="self" type="application/rss+xml" />
-    
-    
+    <atom:link href="https://zwang4.github.io/publication_topics/2/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>AutoReRep: Routing Mathematical Methods for Neural Representation Diagnosis</title>
       <link>https://zwang4.github.io/publication/aaai27/</link>
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      
       <guid>https://zwang4.github.io/publication/aaai27/</guid>
       <description></description>
     </item>
-    
     <item>
       <title>SuperEar: Eavesdropping on Mobile Voice Calls via Stealthy Acoustic Metamaterial</title>
       <link>https://zwang4.github.io/publication/www26/</link>
       <pubDate>Mon, 12 Jan 2026 00:00:00 +0000</pubDate>
-      
       <guid>https://zwang4.github.io/publication/www26/</guid>
       <description></description>
     </item>
-    
     <item>
       <title>Heavy-Ball Momentum Method in Continuous Time and Discretization Error Analysis</title>
       <link>https://zwang4.github.io/publication/nips25/</link>
-      <pubDate>Thu, 18 Sep 2025 09:00:00 +0100</pubDate>
-      
+      <pubDate>Thu, 18 Sep 2025 09:00:00 +0000</pubDate>
       <guid>https://zwang4.github.io/publication/nips25/</guid>
       <description></description>
     </item>
-    
     <item>
       <title>Optimizing Personalized Federated Learning through Adaptive Layer-Wise Learning</title>
       <link>https://zwang4.github.io/publication/ijcai25/</link>
-      <pubDate>Tue, 29 Apr 2025 00:00:00 +0100</pubDate>
-      
+      <pubDate>Tue, 29 Apr 2025 00:00:00 +0000</pubDate>
       <guid>https://zwang4.github.io/publication/ijcai25/</guid>
       <description></description>
     </item>
-    
     <item>
       <title>Effects of Momentum in Implicit Bias of Gradient Flow for Diagonal Linear Networks</title>
       <link>https://zwang4.github.io/publication/aaai25/</link>
       <pubDate>Tue, 10 Dec 2024 00:00:00 +0000</pubDate>
-      
       <guid>https://zwang4.github.io/publication/aaai25/</guid>
       <description></description>
     </item>
-    
     <item>
       <title>Trust Management of Tiny Federated Learning in Internet of Unmanned Aerial Vehicle</title>
       <link>https://zwang4.github.io/publication/iotj/</link>
       <pubDate>Fri, 02 Feb 2024 11:00:00 +0000</pubDate>
-      
       <guid>https://zwang4.github.io/publication/iotj/</guid>
       <description></description>
     </item>
-    
     <item>
       <title>Unleashing the Potential of Acquisition Functions in High-Dimensional Bayesian Optimization</title>
       <link>https://zwang4.github.io/publication/tmlr/</link>
       <pubDate>Fri, 19 Jan 2024 00:00:00 +0000</pubDate>
-      
       <guid>https://zwang4.github.io/publication/tmlr/</guid>
       <description></description>
     </item>
-    
     <item>
       <title>Adaptive Modeling of Uncertainties for Traffic Forecasting</title>
       <link>https://zwang4.github.io/publication/tits/</link>
-      <pubDate>Mon, 09 Oct 2023 11:00:00 +0100</pubDate>
-      
+      <pubDate>Mon, 09 Oct 2023 11:00:00 +0000</pubDate>
       <guid>https://zwang4.github.io/publication/tits/</guid>
       <description></description>
     </item>
-    
     <item>
       <title>DisCo: Distilled Student Models Co-training for Semi-supervised Text Mining</title>
       <link>https://zwang4.github.io/publication/emnlp24/</link>
       <pubDate>Sat, 07 Oct 2023 00:00:00 +0000</pubDate>
-      
       <guid>https://zwang4.github.io/publication/emnlp24/</guid>
       <description></description>
     </item>
-    
     <item>
       <title>CARING: Towards Collaborative and Cross-domain Wi-Fi Sensing: A case study for human activity recognition</title>
       <link>https://zwang4.github.io/publication/tmc/</link>
       <pubDate>Fri, 20 Jan 2023 00:00:00 +0000</pubDate>
-      
       <guid>https://zwang4.github.io/publication/tmc/</guid>
       <description></description>
     </item>
-    
     <item>
       <title>HiGIL: Hierarchical Graph Inference Learning for Fact Checking</title>
       <link>https://zwang4.github.io/publication/icdm/</link>
-      <pubDate>Thu, 13 Oct 2022 00:00:00 +0100</pubDate>
-      
+      <pubDate>Thu, 13 Oct 2022 00:00:00 +0000</pubDate>
       <guid>https://zwang4.github.io/publication/icdm/</guid>
       <description></description>
     </item>
-    
     <item>
       <title>Wi-Learner: Towards One-shot Learning for Cross-Domain Wi-Fi based Gesture Recognition</title>
       <link>https://zwang4.github.io/publication/ubicomp23/</link>
-      <pubDate>Mon, 11 Jul 2022 00:00:00 +0100</pubDate>
-      
+      <pubDate>Mon, 11 Jul 2022 00:00:00 +0000</pubDate>
       <guid>https://zwang4.github.io/publication/ubicomp23/</guid>
       <description></description>
     </item>
-    
     <item>
       <title>Fact-driven Abstractive Summarization by Utilizing Multi-granular Multi-relational Knowledge</title>
       <link>https://zwang4.github.io/publication/talsp22/</link>
       <pubDate>Mon, 07 Mar 2022 00:00:00 +0000</pubDate>
-      
       <guid>https://zwang4.github.io/publication/talsp22/</guid>
       <description></description>
     </item>
-    
     <item>
       <title>Exploring the Impact of Negative Samples of Contrastive Learning: A Case Study of Sentence Embedding</title>
       <link>https://zwang4.github.io/publication/acl22/</link>
       <pubDate>Fri, 25 Feb 2022 00:00:00 +0000</pubDate>
-      
       <guid>https://zwang4.github.io/publication/acl22/</guid>
       <description></description>
     </item>
-    
     <item>
       <title>Explicitly Modeling Importance and Coherence for Timeline Summarization</title>
       <link>https://zwang4.github.io/publication/icassp22/</link>
       <pubDate>Fri, 21 Jan 2022 00:00:00 +0000</pubDate>
-      
       <guid>https://zwang4.github.io/publication/icassp22/</guid>
       <description></description>
     </item>
-    
     <item>
       <title>Reinforcement Learning-based Dialogue Guided Event Extraction to Exploit Argument Relations</title>
       <link>https://zwang4.github.io/publication/taslp21/</link>
       <pubDate>Mon, 06 Dec 2021 00:00:00 +0000</pubDate>
-      
       <guid>https://zwang4.github.io/publication/taslp21/</guid>
       <description></description>
     </item>
-    
     <item>
       <title>Reinforcement Learning-based Dialogue Guided Event Extraction to Exploit Argument Relations</title>
       <link>https://zwang4.github.io/publication/talsp21/</link>
       <pubDate>Fri, 03 Dec 2021 00:00:00 +0000</pubDate>
-      
       <guid>https://zwang4.github.io/publication/talsp21/</guid>
       <description></description>
     </item>
-    
     <item>
       <title>Lifelong Property Price Prediction: A Case Study for the Toronto Real Estate Market</title>
       <link>https://zwang4.github.io/publication/tkde/</link>
-      <pubDate>Sat, 11 Sep 2021 00:00:00 +0100</pubDate>
-      
+      <pubDate>Sat, 11 Sep 2021 00:00:00 +0000</pubDate>
       <guid>https://zwang4.github.io/publication/tkde/</guid>
       <description></description>
     </item>
-    
     <item>
       <title>RISE: Robust Wireless Sensing using Probabilistic and Statistical Assessments</title>
       <link>https://zwang4.github.io/publication/mobicom21/</link>
-      <pubDate>Fri, 06 Aug 2021 00:00:00 +0100</pubDate>
-      
+      <pubDate>Fri, 06 Aug 2021 00:00:00 +0000</pubDate>
       <guid>https://zwang4.github.io/publication/mobicom21/</guid>
       <description></description>
     </item>
-    
     <item>
       <title>CrossGR: Accurate and Low-cost Cross-target Gesture Recognitionusing Wi-Fi</title>
       <link>https://zwang4.github.io/publication/ubicomp21/</link>
       <pubDate>Mon, 11 Jan 2021 00:00:00 +0000</pubDate>
-      
       <guid>https://zwang4.github.io/publication/ubicomp21/</guid>
       <description></description>
     </item>
-    
     <item>
       <title>Towards Context-Aware Code Comment Generation</title>
       <link>https://zwang4.github.io/publication/emnlp20/</link>
       <pubDate>Wed, 23 Sep 2020 00:00:00 +0000</pubDate>
-      
       <guid>https://zwang4.github.io/publication/emnlp20/</guid>
       <description></description>
     </item>
-    
     <item>
       <title>Neighborhood Matching Network for Entity Alignment</title>
       <link>https://zwang4.github.io/publication/acl20/</link>
-      <pubDate>Wed, 01 Apr 2020 00:00:00 +0100</pubDate>
-      
+      <pubDate>Wed, 01 Apr 2020 00:00:00 +0000</pubDate>
       <guid>https://zwang4.github.io/publication/acl20/</guid>
       <description></description>
     </item>
-    
     <item>
       <title>Jointly Learning Entity and Relation Representations for Entity Alignment</title>
       <link>https://zwang4.github.io/publication/emnlp19/</link>
       <pubDate>Tue, 13 Aug 2019 00:00:00 +0000</pubDate>
-      
       <guid>https://zwang4.github.io/publication/emnlp19/</guid>
       <description></description>
     </item>
-    
     <item>
       <title>Lattice CNNs for Matching Based Chinese Question Answering</title>
       <link>https://zwang4.github.io/publication/aaai19/</link>
       <pubDate>Tue, 01 Jan 2019 00:00:00 +0000</pubDate>
-      
       <guid>https://zwang4.github.io/publication/aaai19/</guid>
       <description></description>
     </item>
-    
     <item>
       <title>SleepGuard: Capturing Rich Sleep Information using Smartwatch Sensing Data</title>
       <link>https://zwang4.github.io/publication/ubicomp18/</link>
-      <pubDate>Wed, 11 Jul 2018 00:00:00 +0100</pubDate>
-      
+      <pubDate>Wed, 11 Jul 2018 00:00:00 +0000</pubDate>
       <guid>https://zwang4.github.io/publication/ubicomp18/</guid>
       <description></description>
     </item>
-    
     <item>
       <title>CrossSense: Towards Cross-Site and Large-Scale WiFi Sensing </title>
       <link>https://zwang4.github.io/publication/mobicom18/</link>
-      <pubDate>Sun, 01 Jul 2018 00:00:00 +0100</pubDate>
-      
+      <pubDate>Sun, 01 Jul 2018 00:00:00 +0000</pubDate>
       <guid>https://zwang4.github.io/publication/mobicom18/</guid>
       <description></description>
     </item>
-    
     <item>
       <title>Marrying up Regular Expressions with Neural Networks: A Case Study for Spoken Language Understanding</title>
       <link>https://zwang4.github.io/publication/acl18/</link>
       <pubDate>Sun, 01 Apr 2018 00:00:00 +0000</pubDate>
-      
       <guid>https://zwang4.github.io/publication/acl18/</guid>
       <description></description>
     </item>
-    
     <item>
       <title>Scale Up Event Extraction Learning via Automatic Training Data Generation </title>
       <link>https://zwang4.github.io/publication/aaai18/</link>
       <pubDate>Fri, 05 Jan 2018 00:00:00 +0000</pubDate>
-      
       <guid>https://zwang4.github.io/publication/aaai18/</guid>
       <description></description>
     </item>
-    
     <item>
       <title>Learning with Noise: Enhance Distantly Supervised Relation Extraction with Dynamic Transition Matrix</title>
       <link>https://zwang4.github.io/publication/acl17/</link>
       <pubDate>Sat, 01 Apr 2017 00:00:00 +0000</pubDate>
-      
       <guid>https://zwang4.github.io/publication/acl17/</guid>
       <description></description>
     </item>
-    
   </channel>
 </rss>
