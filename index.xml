@@ -6,9 +6,17 @@
     <generator>Hugo -- gohugo.io</generator>
     <language>en-gb</language>
     <copyright>&amp;copy; 2019</copyright>
-    <lastBuildDate>Thu, 03 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://zwang4.github.io/index.xml" rel="self" type="application/rss+xml" />
     
+    
+    <item>
+      <title>Scaling Quantum Circuit Rewriting with Equality Saturation and Monte Carlo Tree Search</title>
+      <link>https://zwang4.github.io/publication/ipdps27/</link>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://zwang4.github.io/publication/ipdps27/</guid>
+      <description></description>
+    </item>
     
     <item>
       <title>AutoReRep: Routing Mathematical Methods for Neural Representation Diagnosis</title>
@@ -119,14 +127,6 @@
       <link>https://zwang4.github.io/publication/thpc/</link>
       <pubDate>Sat, 03 Jan 2026 00:00:00 +0000</pubDate>
       <guid>https://zwang4.github.io/publication/thpc/</guid>
-      <description></description>
-    </item>
-    
-    <item>
-      <title>Royal Society Industry Fellowship (with Arm Ltd)</title>
-      <link>https://zwang4.github.io/project/rs/</link>
-      <pubDate>Mon, 27 Oct 2025 00:00:00 +0000</pubDate>
-      <guid>https://zwang4.github.io/project/rs/</guid>
       <description></description>
     </item>
     

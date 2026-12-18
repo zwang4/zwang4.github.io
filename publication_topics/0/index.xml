@@ -7,8 +7,15 @@
     <generator>Hugo</generator>
     <language>en-gb</language>
     <copyright>&amp;copy; 2019</copyright>
-    <lastBuildDate>Mon, 30 Nov 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://zwang4.github.io/publication_topics/0/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Scaling Quantum Circuit Rewriting with Equality Saturation and Monte Carlo Tree Search</title>
+      <link>https://zwang4.github.io/publication/ipdps27/</link>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://zwang4.github.io/publication/ipdps27/</guid>
+      <description></description>
+    </item>
     <item>
       <title>ZAStencil: Cost-Guided Stencil Mapping on Arm SME2</title>
       <link>https://zwang4.github.io/publication/ppopp27/</link>
