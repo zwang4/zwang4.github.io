@@ -2,81 +2,81 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Tags on Zheng (Zane) Wang</title>
-    <link>http://localhost:1313/tags/</link>
+    <link>https://zwang4.github.io/tags/</link>
     <description>Recent content in Tags on Zheng (Zane) Wang</description>
     <generator>Hugo</generator>
     <language>en-gb</language>
     <copyright>&amp;copy; 2019</copyright>
     <lastBuildDate>Mon, 27 Oct 2025 00:00:00 +0000</lastBuildDate>
-    <atom:link href="http://localhost:1313/tags/index.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="https://zwang4.github.io/tags/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Compiler</title>
-      <link>http://localhost:1313/tags/compiler/</link>
+      <link>https://zwang4.github.io/tags/compiler/</link>
       <pubDate>Mon, 27 Oct 2025 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/tags/compiler/</guid>
+      <guid>https://zwang4.github.io/tags/compiler/</guid>
       <description></description>
     </item>
     <item>
       <title>Energy-optimisation</title>
-      <link>http://localhost:1313/tags/energy-optimisation/</link>
+      <link>https://zwang4.github.io/tags/energy-optimisation/</link>
       <pubDate>Mon, 27 Oct 2025 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/tags/energy-optimisation/</guid>
+      <guid>https://zwang4.github.io/tags/energy-optimisation/</guid>
       <description></description>
     </item>
     <item>
       <title>Mobile-computing</title>
-      <link>http://localhost:1313/tags/mobile-computing/</link>
+      <link>https://zwang4.github.io/tags/mobile-computing/</link>
       <pubDate>Mon, 27 Oct 2025 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/tags/mobile-computing/</guid>
+      <guid>https://zwang4.github.io/tags/mobile-computing/</guid>
       <description></description>
     </item>
     <item>
       <title>Runtime</title>
-      <link>http://localhost:1313/tags/runtime/</link>
+      <link>https://zwang4.github.io/tags/runtime/</link>
       <pubDate>Mon, 27 Oct 2025 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/tags/runtime/</guid>
+      <guid>https://zwang4.github.io/tags/runtime/</guid>
       <description></description>
     </item>
     <item>
-      <title>Machine-learning</title>
-      <link>http://localhost:1313/tags/machine-learning/</link>
+      <title>Machine learning</title>
+      <link>https://zwang4.github.io/tags/machine-learning/</link>
       <pubDate>Fri, 20 Oct 2023 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/tags/machine-learning/</guid>
+      <guid>https://zwang4.github.io/tags/machine-learning/</guid>
       <description></description>
     </item>
     <item>
       <title>Artificial intelligence</title>
-      <link>http://localhost:1313/tags/artificial-intelligence/</link>
+      <link>https://zwang4.github.io/tags/artificial-intelligence/</link>
       <pubDate>Wed, 10 Aug 2022 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/tags/artificial-intelligence/</guid>
+      <guid>https://zwang4.github.io/tags/artificial-intelligence/</guid>
       <description></description>
     </item>
     <item>
       <title>Bug-detection</title>
-      <link>http://localhost:1313/tags/bug-detection/</link>
+      <link>https://zwang4.github.io/tags/bug-detection/</link>
       <pubDate>Mon, 06 Apr 2020 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/tags/bug-detection/</guid>
+      <guid>https://zwang4.github.io/tags/bug-detection/</guid>
       <description></description>
     </item>
     <item>
       <title>Energy-accouting</title>
-      <link>http://localhost:1313/tags/energy-accouting/</link>
+      <link>https://zwang4.github.io/tags/energy-accouting/</link>
       <pubDate>Thu, 25 Oct 2018 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/tags/energy-accouting/</guid>
+      <guid>https://zwang4.github.io/tags/energy-accouting/</guid>
       <description></description>
     </item>
     <item>
       <title>Parallel-computing</title>
-      <link>http://localhost:1313/tags/parallel-computing/</link>
+      <link>https://zwang4.github.io/tags/parallel-computing/</link>
       <pubDate>Thu, 25 Oct 2018 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/tags/parallel-computing/</guid>
+      <guid>https://zwang4.github.io/tags/parallel-computing/</guid>
       <description></description>
     </item>
     <item>
       <title>Data-center</title>
-      <link>http://localhost:1313/tags/data-center/</link>
+      <link>https://zwang4.github.io/tags/data-center/</link>
       <pubDate>Mon, 27 Apr 2015 00:00:00 +0000</pubDate>
-      <guid>http://localhost:1313/tags/data-center/</guid>
+      <guid>https://zwang4.github.io/tags/data-center/</guid>
       <description></description>
     </item>
   </channel>
