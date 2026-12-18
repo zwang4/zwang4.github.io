@@ -2,25 +2,25 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Bug-detection on Zheng (Zane) Wang</title>
-    <link>https://zwang4.github.io/tags/bug-detection/</link>
+    <link>http://localhost:1313/tags/bug-detection/</link>
     <description>Recent content in Bug-detection on Zheng (Zane) Wang</description>
     <generator>Hugo</generator>
     <language>en-gb</language>
     <copyright>&amp;copy; 2019</copyright>
     <lastBuildDate>Mon, 06 Apr 2020 00:00:00 +0000</lastBuildDate>
-    <atom:link href="https://zwang4.github.io/tags/bug-detection/index.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="http://localhost:1313/tags/bug-detection/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Toward Easy Parallel Programming</title>
-      <link>https://zwang4.github.io/project/pattern/</link>
+      <link>http://localhost:1313/project/pattern/</link>
       <pubDate>Mon, 06 Apr 2020 00:00:00 +0000</pubDate>
-      <guid>https://zwang4.github.io/project/pattern/</guid>
+      <guid>http://localhost:1313/project/pattern/</guid>
       <description>The Royal Society International Collaboration Grant, PI, 03/2020 - 03/2022</description>
     </item>
     <item>
       <title>Software Bug Detection and Fix Generation by Learning from Large Code Examples</title>
-      <link>https://zwang4.github.io/project/bigcode/</link>
+      <link>http://localhost:1313/project/bigcode/</link>
       <pubDate>Thu, 27 Apr 2017 00:00:00 +0000</pubDate>
-      <guid>https://zwang4.github.io/project/bigcode/</guid>
+      <guid>http://localhost:1313/project/bigcode/</guid>
       <description>The Royal Society International Collaboration Grant, PI, 03/2017 - 03/2019</description>
     </item>
   </channel>

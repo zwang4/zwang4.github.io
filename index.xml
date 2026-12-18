@@ -1,132 +1,132 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Zheng (Zane) Wang on Zheng (Zane) Wang</title>
-    <link>https://zwang4.github.io/</link>
+    <link>http://localhost:1313/</link>
     <description>Recent content in Zheng (Zane) Wang on Zheng (Zane) Wang</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>en-gb</language>
     <copyright>&amp;copy; 2019</copyright>
     <lastBuildDate>Thu, 03 Dec 2026 00:00:00 +0000</lastBuildDate>
-    <atom:link href="https://zwang4.github.io/index.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="http://localhost:1313/index.xml" rel="self" type="application/rss+xml" />
     
     
     <item>
       <title>AutoReRep: Routing Mathematical Methods for Neural Representation Diagnosis</title>
-      <link>https://zwang4.github.io/publication/aaai27/</link>
+      <link>http://localhost:1313/publication/aaai27/</link>
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <guid>https://zwang4.github.io/publication/aaai27/</guid>
+      <guid>http://localhost:1313/publication/aaai27/</guid>
       <description></description>
     </item>
     
     <item>
       <title>ZAStencil: Cost-Guided Stencil Mapping on Arm SME2</title>
-      <link>https://zwang4.github.io/publication/ppopp27/</link>
+      <link>http://localhost:1313/publication/ppopp27/</link>
       <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-      <guid>https://zwang4.github.io/publication/ppopp27/</guid>
+      <guid>http://localhost:1313/publication/ppopp27/</guid>
       <description></description>
     </item>
     
     <item>
       <title>CapOpt: Capability-aware Superoptimization for Secure and Provably Faster Code</title>
-      <link>https://zwang4.github.io/publication/oopsla26/</link>
+      <link>http://localhost:1313/publication/oopsla26/</link>
       <pubDate>Sun, 02 Aug 2026 00:00:00 +0000</pubDate>
-      <guid>https://zwang4.github.io/publication/oopsla26/</guid>
+      <guid>http://localhost:1313/publication/oopsla26/</guid>
       <description></description>
     </item>
     
     <item>
       <title>SYNERGYSCALE: Optimizing Offloading and Task Partitioning for Efficient Model Training</title>
-      <link>https://zwang4.github.io/publication/tpds26/</link>
+      <link>http://localhost:1313/publication/tpds26/</link>
       <pubDate>Sat, 01 Aug 2026 00:00:00 +0000</pubDate>
-      <guid>https://zwang4.github.io/publication/tpds26/</guid>
+      <guid>http://localhost:1313/publication/tpds26/</guid>
       <description></description>
     </item>
     
     <item>
       <title>Scaling Quantum Circuit Optimization via Guided Exploration and Global Context Learning</title>
-      <link>https://zwang4.github.io/publication/sc26/</link>
+      <link>http://localhost:1313/publication/sc26/</link>
       <pubDate>Thu, 02 Jul 2026 00:00:00 +0000</pubDate>
-      <guid>https://zwang4.github.io/publication/sc26/</guid>
+      <guid>http://localhost:1313/publication/sc26/</guid>
       <description></description>
     </item>
     
     <item>
       <title>FluidGPU: Fine-Grained Kernel Disaggregation for Large Model Inference on Heterogeneous GPUs</title>
-      <link>https://zwang4.github.io/publication/sc26-1/</link>
+      <link>http://localhost:1313/publication/sc26-1/</link>
       <pubDate>Wed, 01 Jul 2026 00:00:00 +0000</pubDate>
-      <guid>https://zwang4.github.io/publication/sc26-1/</guid>
+      <guid>http://localhost:1313/publication/sc26-1/</guid>
       <description></description>
     </item>
     
     <item>
       <title>Interpreter Memory Safety via Differential Fuzzing with a CHERI on Top</title>
-      <link>https://zwang4.github.io/publication/ismm26/</link>
+      <link>http://localhost:1313/publication/ismm26/</link>
       <pubDate>Sun, 03 May 2026 00:00:00 +0000</pubDate>
-      <guid>https://zwang4.github.io/publication/ismm26/</guid>
+      <guid>http://localhost:1313/publication/ismm26/</guid>
       <description></description>
     </item>
     
     <item>
       <title>When Grammar Guides the Attack: Uncovering Control-Plane Vulnerabilities in LLMs with Structured Output</title>
-      <link>https://zwang4.github.io/publication/ccs26/</link>
+      <link>http://localhost:1313/publication/ccs26/</link>
       <pubDate>Fri, 01 May 2026 00:00:00 +0000</pubDate>
-      <guid>https://zwang4.github.io/publication/ccs26/</guid>
+      <guid>http://localhost:1313/publication/ccs26/</guid>
       <description></description>
     </item>
     
     <item>
       <title>Augmenting LLM Code Translation with Compiler Analysis for C to Triton Kernel Generation</title>
-      <link>https://zwang4.github.io/publication/aihpc2/</link>
+      <link>http://localhost:1313/publication/aihpc2/</link>
       <pubDate>Sun, 12 Apr 2026 00:00:00 +0000</pubDate>
-      <guid>https://zwang4.github.io/publication/aihpc2/</guid>
+      <guid>http://localhost:1313/publication/aihpc2/</guid>
       <description></description>
     </item>
     
     <item>
       <title>Enhance Performance Tuning via LLM-guided Search Templates</title>
-      <link>https://zwang4.github.io/publication/aihpc/</link>
+      <link>http://localhost:1313/publication/aihpc/</link>
       <pubDate>Sun, 12 Apr 2026 00:00:00 +0000</pubDate>
-      <guid>https://zwang4.github.io/publication/aihpc/</guid>
+      <guid>http://localhost:1313/publication/aihpc/</guid>
       <description></description>
     </item>
     
     <item>
       <title>KVSwap: Disk-aware KV Cache Offloading for Long-Context On-device Inference</title>
-      <link>https://zwang4.github.io/publication/mobisys26/</link>
+      <link>http://localhost:1313/publication/mobisys26/</link>
       <pubDate>Thu, 12 Mar 2026 00:00:00 +0000</pubDate>
-      <guid>https://zwang4.github.io/publication/mobisys26/</guid>
+      <guid>http://localhost:1313/publication/mobisys26/</guid>
       <description></description>
     </item>
     
     <item>
       <title>Lifting Optimized Binaries to Canonical Compiler IR via Structure-Aware Retrieval and Iterative Verification</title>
-      <link>https://zwang4.github.io/publication/acl26/</link>
+      <link>http://localhost:1313/publication/acl26/</link>
       <pubDate>Sun, 01 Mar 2026 00:00:00 +0000</pubDate>
-      <guid>https://zwang4.github.io/publication/acl26/</guid>
+      <guid>http://localhost:1313/publication/acl26/</guid>
       <description></description>
     </item>
     
     <item>
       <title>SuperEar: Eavesdropping on Mobile Voice Calls via Stealthy Acoustic Metamaterial</title>
-      <link>https://zwang4.github.io/publication/www26/</link>
+      <link>http://localhost:1313/publication/www26/</link>
       <pubDate>Mon, 12 Jan 2026 00:00:00 +0000</pubDate>
-      <guid>https://zwang4.github.io/publication/www26/</guid>
+      <guid>http://localhost:1313/publication/www26/</guid>
       <description></description>
     </item>
     
     <item>
       <title>The new compiler stack: a survey on the synergy of LLMs and compilers</title>
-      <link>https://zwang4.github.io/publication/thpc/</link>
+      <link>http://localhost:1313/publication/thpc/</link>
       <pubDate>Sat, 03 Jan 2026 00:00:00 +0000</pubDate>
-      <guid>https://zwang4.github.io/publication/thpc/</guid>
+      <guid>http://localhost:1313/publication/thpc/</guid>
       <description></description>
     </item>
     
     <item>
       <title>Royal Society Industry Fellowship (with Arm Ltd)</title>
-      <link>https://zwang4.github.io/project/rs/</link>
+      <link>http://localhost:1313/project/rs/</link>
       <pubDate>Mon, 27 Oct 2025 00:00:00 +0000</pubDate>
-      <guid>https://zwang4.github.io/project/rs/</guid>
+      <guid>http://localhost:1313/project/rs/</guid>
       <description></description>
     </item>
     

@@ -2,39 +2,39 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Parallel-computing on Zheng (Zane) Wang</title>
-    <link>https://zwang4.github.io/tags/parallel-computing/</link>
+    <link>http://localhost:1313/tags/parallel-computing/</link>
     <description>Recent content in Parallel-computing on Zheng (Zane) Wang</description>
     <generator>Hugo</generator>
     <language>en-gb</language>
     <copyright>&amp;copy; 2019</copyright>
     <lastBuildDate>Thu, 25 Oct 2018 00:00:00 +0000</lastBuildDate>
-    <atom:link href="https://zwang4.github.io/tags/parallel-computing/index.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="http://localhost:1313/tags/parallel-computing/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>GEM: translational software for outbreak analysis </title>
-      <link>https://zwang4.github.io/project/welcometrust/</link>
+      <link>http://localhost:1313/project/welcometrust/</link>
       <pubDate>Thu, 25 Oct 2018 00:00:00 +0000</pubDate>
-      <guid>https://zwang4.github.io/project/welcometrust/</guid>
+      <guid>http://localhost:1313/project/welcometrust/</guid>
       <description>WelcomeTrust, Co-PI, 2020 - 2021</description>
     </item>
     <item>
       <title> SANDeRs: Smart, Adaptive Compilation for Dark Silicon</title>
-      <link>https://zwang4.github.io/project/sanders/</link>
+      <link>http://localhost:1313/project/sanders/</link>
       <pubDate>Wed, 01 Jul 2015 00:00:00 +0000</pubDate>
-      <guid>https://zwang4.github.io/project/sanders/</guid>
+      <guid>http://localhost:1313/project/sanders/</guid>
       <description>EPSRC, PI, 06 / 2015 - 12 / 2017</description>
     </item>
     <item>
       <title>DIVIDEND: Distributed Heterogeneous Vertically IntegrateD ENergy Efficient Data centres  </title>
-      <link>https://zwang4.github.io/project/dividend/</link>
+      <link>http://localhost:1313/project/dividend/</link>
       <pubDate>Mon, 27 Apr 2015 00:00:00 +0000</pubDate>
-      <guid>https://zwang4.github.io/project/dividend/</guid>
+      <guid>http://localhost:1313/project/dividend/</guid>
       <description>EPSRC, PI, 01 / 2015 - 12 / 2016</description>
     </item>
     <item>
       <title>ALEA: Abstraction-Level Energy Accounting for Many-core Programming Languages </title>
-      <link>https://zwang4.github.io/project/alea/</link>
+      <link>http://localhost:1313/project/alea/</link>
       <pubDate>Sun, 27 Apr 2014 00:00:00 +0000</pubDate>
-      <guid>https://zwang4.github.io/project/alea/</guid>
+      <guid>http://localhost:1313/project/alea/</guid>
       <description>EPSRC, CoI, 12 / 2013 - 12 / 2016</description>
     </item>
   </channel>
