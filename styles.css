@@ -1260,6 +1260,14 @@ nav#navbar-main li {
   background-color: transparent;
 }
 
+/* Keep the full menu on one row; below this width it collapses to a button. */
+@media screen and (min-width: 1201px) {
+  .navbar-nav > li > a {
+    padding-left: 9px;
+    padding-right: 9px;
+  }
+}
+
 @media screen and (max-width: 1200px) {
   .navbar {
     min-height: 50px !important;
