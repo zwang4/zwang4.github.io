@@ -57,7 +57,7 @@ body {
   padding-top: 0;
   counter-reset: captions;
 }
-@media screen and (max-width: 1200px) { /* Match max-width of .nav-bar query. */
+@media screen and (max-width: 991.98px) { /* Match max-width of .nav-bar query. */
   body {
     margin-top: 51px; /* Offset body content by navbar height. */
   }
@@ -1260,15 +1260,77 @@ nav#navbar-main li {
   background-color: transparent;
 }
 
-/* Keep the full menu on one row; below this width it collapses to a button. */
-@media screen and (min-width: 1201px) {
-  .navbar-nav > li > a {
-    padding-left: 9px;
-    padding-right: 9px;
+/* Full menu: keep the site name and the menu on one row, sharing a text baseline.
+   Below this width the menu collapses to a button. */
+@media screen and (min-width: 992px) {
+  #navbar-main > .container {
+    display: flex;
+    flex-wrap: nowrap;
+    align-items: baseline;
+  }
+
+  /* Bootstrap's clearfix boxes and floats would otherwise hide the text baseline. */
+  #navbar-main > .container::before,
+  #navbar-main > .container::after,
+  #navbar-main .navbar-header::before,
+  #navbar-main .navbar-header::after,
+  #navbar-main .navbar-collapse::before,
+  #navbar-main .navbar-collapse::after,
+  #navbar-main .navbar-nav::before,
+  #navbar-main .navbar-nav::after {
+    display: none;
+  }
+
+  #navbar-main .navbar-brand {
+    display: block;
+    float: none;
+  }
+
+  #navbar-main .navbar-header {
+    flex: none;
+  }
+
+  #navbar-main .navbar-collapse {
+    flex: 1 1 auto;
+  }
+
+  #navbar-main .navbar-nav {
+    display: flex;
+    float: none !important;
+  }
+
+  #navbar-main .navbar-nav.navbar-right {
+    justify-content: flex-start;
+    width: max-content;
+    margin-left: auto;
+  }
+
+  #navbar-main .navbar-nav > li > a {
+    padding: 10px 11px 7px;
   }
 }
 
-@media screen and (max-width: 1200px) {
+/* Narrower desktop windows: smaller text and gaps, so everything still fits on the row. */
+@media screen and (min-width: 992px) and (max-width: 1199.98px) {
+  #navbar-main > .container {
+    width: auto;
+  }
+
+  #navbar-main .navbar-brand {
+    font-size: 18px;
+  }
+
+  nav#navbar-main .navbar-nav > li {
+    font-size: 13px;
+  }
+
+  #navbar-main .navbar-nav > li > a {
+    padding-left: 7px;
+    padding-right: 7px;
+  }
+}
+
+@media screen and (max-width: 991.98px) {
   .navbar {
     min-height: 50px !important;
   }
