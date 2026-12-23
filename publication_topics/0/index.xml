@@ -7,7 +7,7 @@
     <generator>Hugo</generator>
     <language>en-gb</language>
     <copyright>&amp;copy; 2019</copyright>
-    <lastBuildDate>Fri, 18 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Jun 2027 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://zwang4.github.io/publication_topics/0/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Scaling Quantum Circuit Rewriting with Equality Saturation and Monte Carlo Tree Search</title>
@@ -241,7 +241,7 @@
       <description></description>
     </item>
     <item>
-      <title>Towards Scalable Supercomputing Resource Management</title>
+      <title>Towards Scalable Resource Management for Supercomputers</title>
       <link>https://zwang4.github.io/publication/sc22-1/</link>
       <pubDate>Mon, 13 Jun 2022 00:00:00 +0000</pubDate>
       <guid>https://zwang4.github.io/publication/sc22-1/</guid>

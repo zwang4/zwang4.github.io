@@ -7,7 +7,7 @@
     <generator>Hugo</generator>
     <language>en-gb</language>
     <copyright>&amp;copy; 2019</copyright>
-    <lastBuildDate>Fri, 18 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Jun 2027 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://zwang4.github.io/publication/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Scaling Quantum Circuit Rewriting with Equality Saturation and Monte Carlo Tree Search</title>
@@ -17,17 +17,17 @@
       <description></description>
     </item>
     <item>
-      <title>AutoReRep: Routing Mathematical Methods for Neural Representation Diagnosis</title>
-      <link>https://zwang4.github.io/publication/aaai27/</link>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <guid>https://zwang4.github.io/publication/aaai27/</guid>
-      <description></description>
-    </item>
-    <item>
       <title>ZAStencil: Cost-Guided Stencil Mapping on Arm SME2</title>
       <link>https://zwang4.github.io/publication/ppopp27/</link>
       <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
       <guid>https://zwang4.github.io/publication/ppopp27/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>AutoReRep: Routing Mathematical Methods for Neural Representation Diagnosis</title>
+      <link>https://zwang4.github.io/publication/aaai27/</link>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://zwang4.github.io/publication/aaai27/</guid>
       <description></description>
     </item>
     <item>
@@ -101,7 +101,7 @@
       <description></description>
     </item>
     <item>
-      <title>SuperEar: Eavesdropping on Mobile Voice Calls via Stealthy Acoustic Metamaterial</title>
+      <title>SuperEar: Eavesdropping on Mobile Voice Calls via Stealthy Acoustic Metamaterials</title>
       <link>https://zwang4.github.io/publication/www26/</link>
       <pubDate>Mon, 12 Jan 2026 00:00:00 +0000</pubDate>
       <guid>https://zwang4.github.io/publication/www26/</guid>
@@ -150,7 +150,7 @@
       <description></description>
     </item>
     <item>
-      <title>MetaGuardian: Enhancing Voice Assistant Security through Advanced Acoustic Metamaterial</title>
+      <title>MetaGuardian: Enhancing Voice Assistant Security through Advanced Acoustic Metamaterials</title>
       <link>https://zwang4.github.io/publication/mobicom25/</link>
       <pubDate>Fri, 20 Jun 2025 12:00:00 +0000</pubDate>
       <guid>https://zwang4.github.io/publication/mobicom25/</guid>
@@ -175,6 +175,13 @@
       <link>https://zwang4.github.io/publication/ijcai25/</link>
       <pubDate>Tue, 29 Apr 2025 00:00:00 +0000</pubDate>
       <guid>https://zwang4.github.io/publication/ijcai25/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Effects of Momentum in Implicit Bias of Gradient Flow for Diagonal Linear Networks</title>
+      <link>https://zwang4.github.io/publication/aaai25/</link>
+      <pubDate>Tue, 25 Feb 2025 00:00:00 +0000</pubDate>
+      <guid>https://zwang4.github.io/publication/aaai25/</guid>
       <description></description>
     </item>
     <item>
@@ -213,13 +220,6 @@
       <description></description>
     </item>
     <item>
-      <title>Effects of Momentum in Implicit Bias of Gradient Flow for Diagonal Linear Networks</title>
-      <link>https://zwang4.github.io/publication/aaai25/</link>
-      <pubDate>Tue, 10 Dec 2024 00:00:00 +0000</pubDate>
-      <guid>https://zwang4.github.io/publication/aaai25/</guid>
-      <description></description>
-    </item>
-    <item>
       <title>Introducing Compiler Semantics into Large Language Models as Programming Language Translators: A Case Study of C to x86 Assembly</title>
       <link>https://zwang4.github.io/publication/emnlp24-2/</link>
       <pubDate>Mon, 21 Oct 2024 00:00:00 +0000</pubDate>
@@ -248,7 +248,7 @@
       <description></description>
     </item>
     <item>
-      <title>Trust Management of Tiny Federated Learning in Internet of Unmanned Aerial Vehicle</title>
+      <title>Trust Management of Tiny Federated Learning in Internet of Unmanned Aerial Vehicles</title>
       <link>https://zwang4.github.io/publication/iotj/</link>
       <pubDate>Fri, 02 Feb 2024 11:00:00 +0000</pubDate>
       <guid>https://zwang4.github.io/publication/iotj/</guid>
@@ -395,7 +395,7 @@
       <description></description>
     </item>
     <item>
-      <title>Towards Scalable Supercomputing Resource Management</title>
+      <title>Towards Scalable Resource Management for Supercomputers</title>
       <link>https://zwang4.github.io/publication/sc22-1/</link>
       <pubDate>Mon, 13 Jun 2022 00:00:00 +0000</pubDate>
       <guid>https://zwang4.github.io/publication/sc22-1/</guid>
@@ -455,13 +455,6 @@
       <link>https://zwang4.github.io/publication/taslp21/</link>
       <pubDate>Mon, 06 Dec 2021 00:00:00 +0000</pubDate>
       <guid>https://zwang4.github.io/publication/taslp21/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Reinforcement Learning-based Dialogue Guided Event Extraction to Exploit Argument Relations</title>
-      <link>https://zwang4.github.io/publication/talsp21/</link>
-      <pubDate>Fri, 03 Dec 2021 00:00:00 +0000</pubDate>
-      <guid>https://zwang4.github.io/publication/talsp21/</guid>
       <description></description>
     </item>
     <item>
@@ -535,7 +528,7 @@
       <description></description>
     </item>
     <item>
-      <title>CrossGR: Accurate and Low-cost Cross-target Gesture Recognitionusing Wi-Fi</title>
+      <title>CrossGR: Accurate and Low-cost Cross-target Gesture Recognition using Wi-Fi</title>
       <link>https://zwang4.github.io/publication/ubicomp21/</link>
       <pubDate>Mon, 11 Jan 2021 00:00:00 +0000</pubDate>
       <guid>https://zwang4.github.io/publication/ubicomp21/</guid>

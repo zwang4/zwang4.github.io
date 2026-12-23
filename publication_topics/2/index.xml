@@ -7,7 +7,7 @@
     <generator>Hugo</generator>
     <language>en-gb</language>
     <copyright>&amp;copy; 2019</copyright>
-    <lastBuildDate>Thu, 03 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 16 Feb 2027 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://zwang4.github.io/publication_topics/2/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>AutoReRep: Routing Mathematical Methods for Neural Representation Diagnosis</title>
@@ -17,7 +17,7 @@
       <description></description>
     </item>
     <item>
-      <title>SuperEar: Eavesdropping on Mobile Voice Calls via Stealthy Acoustic Metamaterial</title>
+      <title>SuperEar: Eavesdropping on Mobile Voice Calls via Stealthy Acoustic Metamaterials</title>
       <link>https://zwang4.github.io/publication/www26/</link>
       <pubDate>Mon, 12 Jan 2026 00:00:00 +0000</pubDate>
       <guid>https://zwang4.github.io/publication/www26/</guid>
@@ -40,12 +40,12 @@
     <item>
       <title>Effects of Momentum in Implicit Bias of Gradient Flow for Diagonal Linear Networks</title>
       <link>https://zwang4.github.io/publication/aaai25/</link>
-      <pubDate>Tue, 10 Dec 2024 00:00:00 +0000</pubDate>
+      <pubDate>Tue, 25 Feb 2025 00:00:00 +0000</pubDate>
       <guid>https://zwang4.github.io/publication/aaai25/</guid>
       <description></description>
     </item>
     <item>
-      <title>Trust Management of Tiny Federated Learning in Internet of Unmanned Aerial Vehicle</title>
+      <title>Trust Management of Tiny Federated Learning in Internet of Unmanned Aerial Vehicles</title>
       <link>https://zwang4.github.io/publication/iotj/</link>
       <pubDate>Fri, 02 Feb 2024 11:00:00 +0000</pubDate>
       <guid>https://zwang4.github.io/publication/iotj/</guid>
@@ -122,13 +122,6 @@
       <description></description>
     </item>
     <item>
-      <title>Reinforcement Learning-based Dialogue Guided Event Extraction to Exploit Argument Relations</title>
-      <link>https://zwang4.github.io/publication/talsp21/</link>
-      <pubDate>Fri, 03 Dec 2021 00:00:00 +0000</pubDate>
-      <guid>https://zwang4.github.io/publication/talsp21/</guid>
-      <description></description>
-    </item>
-    <item>
       <title>Lifelong Property Price Prediction: A Case Study for the Toronto Real Estate Market</title>
       <link>https://zwang4.github.io/publication/tkde/</link>
       <pubDate>Sat, 11 Sep 2021 00:00:00 +0000</pubDate>
@@ -143,7 +136,7 @@
       <description></description>
     </item>
     <item>
-      <title>CrossGR: Accurate and Low-cost Cross-target Gesture Recognitionusing Wi-Fi</title>
+      <title>CrossGR: Accurate and Low-cost Cross-target Gesture Recognition using Wi-Fi</title>
       <link>https://zwang4.github.io/publication/ubicomp21/</link>
       <pubDate>Mon, 11 Jan 2021 00:00:00 +0000</pubDate>
       <guid>https://zwang4.github.io/publication/ubicomp21/</guid>
